@@ -1,0 +1,1901 @@
+{
+  "packId": "pack_surah_020_tr",
+  "version": 1,
+  "surahId": 20,
+  "ayahs": [
+    {
+      "ayahNumber": 1,
+      "textUthmani": " طه",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "textUthmani": "مَآ أَنزَلْنَا عَلَيْكَ ٱلْقُرْءَانَ لِتَشْقَىٰٓ",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "textUthmani": "إِلَّا تَذْكِرَةً لِّمَن يَخْشَىٰ",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "textUthmani": "تَنزِيلًا مِّمَّنْ خَلَقَ ٱلْأَرْضَ وَٱلسَّمَـٰوَٰتِ ٱلْعُلَى",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "textUthmani": "ٱلرَّحْمَـٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "textUthmani": "لَهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ وَمَا بَيْنَهُمَا وَمَا تَحْتَ ٱلثَّرَىٰ",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "textUthmani": "وَإِن تَجْهَرْ بِٱلْقَوْلِ فَإِنَّهُۥ يَعْلَمُ ٱلسِّرَّ وَأَخْفَى",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "textUthmani": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ۖ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 9,
+      "textUthmani": "وَهَلْ أَتَىٰكَ حَدِيثُ مُوسَىٰٓ",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 10,
+      "textUthmani": "إِذْ رَءَا نَارًا فَقَالَ لِأَهْلِهِ ٱمْكُثُوٓا۟ إِنِّىٓ ءَانَسْتُ نَارًا لَّعَلِّىٓ ءَاتِيكُم مِّنْهَا بِقَبَسٍ أَوْ أَجِدُ عَلَى ٱلنَّارِ هُدًى",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 11,
+      "textUthmani": "فَلَمَّآ أَتَىٰهَا نُودِىَ يَـٰمُوسَىٰٓ",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 12,
+      "textUthmani": "إِنِّىٓ أَنَا۠ رَبُّكَ فَٱخْلَعْ نَعْلَيْكَ ۖ إِنَّكَ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى",
+      "pageNumber": 312,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 13,
+      "textUthmani": "وَأَنَا ٱخْتَرْتُكَ فَٱسْتَمِعْ لِمَا يُوحَىٰٓ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 14,
+      "textUthmani": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 15,
+      "textUthmani": "إِنَّ ٱلسَّاعَةَ ءَاتِيَةٌ أَكَادُ أُخْفِيهَا لِتُجْزَىٰ كُلُّ نَفْسٍۭ بِمَا تَسْعَىٰ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 16,
+      "textUthmani": "فَلَا يَصُدَّنَّكَ عَنْهَا مَن لَّا يُؤْمِنُ بِهَا وَٱتَّبَعَ هَوَىٰهُ فَتَرْدَىٰ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 17,
+      "textUthmani": "وَمَا تِلْكَ بِيَمِينِكَ يَـٰمُوسَىٰ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 18,
+      "textUthmani": "قَالَ هِىَ عَصَاىَ أَتَوَكَّؤُا۟ عَلَيْهَا وَأَهُشُّ بِهَا عَلَىٰ غَنَمِى وَلِىَ فِيهَا مَـَٔارِبُ أُخْرَىٰ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 19,
+      "textUthmani": "قَالَ أَلْقِهَا يَـٰمُوسَىٰ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 20,
+      "textUthmani": "فَأَلْقَىٰهَا فَإِذَا هِىَ حَيَّةٌ تَسْعَىٰ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 21,
+      "textUthmani": "قَالَ خُذْهَا وَلَا تَخَفْ ۖ سَنُعِيدُهَا سِيرَتَهَا ٱلْأُولَىٰ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 22,
+      "textUthmani": "وَٱضْمُمْ يَدَكَ إِلَىٰ جَنَاحِكَ تَخْرُجْ بَيْضَآءَ مِنْ غَيْرِ سُوٓءٍ ءَايَةً أُخْرَىٰ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 23,
+      "textUthmani": "لِنُرِيَكَ مِنْ ءَايَـٰتِنَا ٱلْكُبْرَى",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 24,
+      "textUthmani": "ٱذْهَبْ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 25,
+      "textUthmani": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 26,
+      "textUthmani": "وَيَسِّرْ لِىٓ أَمْرِى",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 27,
+      "textUthmani": "وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 28,
+      "textUthmani": "يَفْقَهُوا۟ قَوْلِى",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 29,
+      "textUthmani": "وَٱجْعَل لِّى وَزِيرًا مِّنْ أَهْلِى",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 30,
+      "textUthmani": "هَـٰرُونَ أَخِى",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 31,
+      "textUthmani": "ٱشْدُدْ بِهِۦٓ أَزْرِى",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 32,
+      "textUthmani": "وَأَشْرِكْهُ فِىٓ أَمْرِى",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 33,
+      "textUthmani": "كَىْ نُسَبِّحَكَ كَثِيرًا",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 34,
+      "textUthmani": "وَنَذْكُرَكَ كَثِيرًا",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 35,
+      "textUthmani": "إِنَّكَ كُنتَ بِنَا بَصِيرًا",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 36,
+      "textUthmani": "قَالَ قَدْ أُوتِيتَ سُؤْلَكَ يَـٰمُوسَىٰ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 37,
+      "textUthmani": "وَلَقَدْ مَنَنَّا عَلَيْكَ مَرَّةً أُخْرَىٰٓ",
+      "pageNumber": 313,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 38,
+      "textUthmani": "إِذْ أَوْحَيْنَآ إِلَىٰٓ أُمِّكَ مَا يُوحَىٰٓ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 39,
+      "textUthmani": "أَنِ ٱقْذِفِيهِ فِى ٱلتَّابُوتِ فَٱقْذِفِيهِ فِى ٱلْيَمِّ فَلْيُلْقِهِ ٱلْيَمُّ بِٱلسَّاحِلِ يَأْخُذْهُ عَدُوٌّ لِّى وَعَدُوٌّ لَّهُۥ ۚ وَأَلْقَيْتُ عَلَيْكَ مَحَبَّةً مِّنِّى وَلِتُصْنَعَ عَلَىٰ عَيْنِىٓ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 40,
+      "textUthmani": "إِذْ تَمْشِىٓ أُخْتُكَ فَتَقُولُ هَلْ أَدُلُّكُمْ عَلَىٰ مَن يَكْفُلُهُۥ ۖ فَرَجَعْنَـٰكَ إِلَىٰٓ أُمِّكَ كَىْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ ۚ وَقَتَلْتَ نَفْسًا فَنَجَّيْنَـٰكَ مِنَ ٱلْغَمِّ وَفَتَنَّـٰكَ فُتُونًا ۚ فَلَبِثْتَ سِنِينَ فِىٓ أَهْلِ مَدْيَنَ ثُمَّ جِئْتَ عَلَىٰ قَدَرٍ يَـٰمُوسَىٰ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 41,
+      "textUthmani": "وَٱصْطَنَعْتُكَ لِنَفْسِى",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 42,
+      "textUthmani": "ٱذْهَبْ أَنتَ وَأَخُوكَ بِـَٔايَـٰتِى وَلَا تَنِيَا فِى ذِكْرِى",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 43,
+      "textUthmani": "ٱذْهَبَآ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 44,
+      "textUthmani": "فَقُولَا لَهُۥ قَوْلًا لَّيِّنًا لَّعَلَّهُۥ يَتَذَكَّرُ أَوْ يَخْشَىٰ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 45,
+      "textUthmani": "قَالَا رَبَّنَآ إِنَّنَا نَخَافُ أَن يَفْرُطَ عَلَيْنَآ أَوْ أَن يَطْغَىٰ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 46,
+      "textUthmani": "قَالَ لَا تَخَافَآ ۖ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 47,
+      "textUthmani": "فَأْتِيَاهُ فَقُولَآ إِنَّا رَسُولَا رَبِّكَ فَأَرْسِلْ مَعَنَا بَنِىٓ إِسْرَٰٓءِيلَ وَلَا تُعَذِّبْهُمْ ۖ قَدْ جِئْنَـٰكَ بِـَٔايَةٍ مِّن رَّبِّكَ ۖ وَٱلسَّلَـٰمُ عَلَىٰ مَنِ ٱتَّبَعَ ٱلْهُدَىٰٓ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 48,
+      "textUthmani": "إِنَّا قَدْ أُوحِىَ إِلَيْنَآ أَنَّ ٱلْعَذَابَ عَلَىٰ مَن كَذَّبَ وَتَوَلَّىٰ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 49,
+      "textUthmani": "قَالَ فَمَن رَّبُّكُمَا يَـٰمُوسَىٰ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 50,
+      "textUthmani": "قَالَ رَبُّنَا ٱلَّذِىٓ أَعْطَىٰ كُلَّ شَىْءٍ خَلْقَهُۥ ثُمَّ هَدَىٰ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 51,
+      "textUthmani": "قَالَ فَمَا بَالُ ٱلْقُرُونِ ٱلْأُولَىٰ",
+      "pageNumber": 314,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 52,
+      "textUthmani": "قَالَ عِلْمُهَا عِندَ رَبِّى فِى كِتَـٰبٍ ۖ لَّا يَضِلُّ رَبِّى وَلَا يَنسَى",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 53,
+      "textUthmani": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ مَهْدًا وَسَلَكَ لَكُمْ فِيهَا سُبُلًا وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَخْرَجْنَا بِهِۦٓ أَزْوَٰجًا مِّن نَّبَاتٍ شَتَّىٰ",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 54,
+      "textUthmani": "كُلُوا۟ وَٱرْعَوْا۟ أَنْعَـٰمَكُمْ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّأُو۟لِى ٱلنُّهَىٰ",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 55,
+      "textUthmani": "۞ مِنْهَا خَلَقْنَـٰكُمْ وَفِيهَا نُعِيدُكُمْ وَمِنْهَا نُخْرِجُكُمْ تَارَةً أُخْرَىٰ",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 56,
+      "textUthmani": "وَلَقَدْ أَرَيْنَـٰهُ ءَايَـٰتِنَا كُلَّهَا فَكَذَّبَ وَأَبَىٰ",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 57,
+      "textUthmani": "قَالَ أَجِئْتَنَا لِتُخْرِجَنَا مِنْ أَرْضِنَا بِسِحْرِكَ يَـٰمُوسَىٰ",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 58,
+      "textUthmani": "فَلَنَأْتِيَنَّكَ بِسِحْرٍ مِّثْلِهِۦ فَٱجْعَلْ بَيْنَنَا وَبَيْنَكَ مَوْعِدًا لَّا نُخْلِفُهُۥ نَحْنُ وَلَآ أَنتَ مَكَانًا سُوًى",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 59,
+      "textUthmani": "قَالَ مَوْعِدُكُمْ يَوْمُ ٱلزِّينَةِ وَأَن يُحْشَرَ ٱلنَّاسُ ضُحًى",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 60,
+      "textUthmani": "فَتَوَلَّىٰ فِرْعَوْنُ فَجَمَعَ كَيْدَهُۥ ثُمَّ أَتَىٰ",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 61,
+      "textUthmani": "قَالَ لَهُم مُّوسَىٰ وَيْلَكُمْ لَا تَفْتَرُوا۟ عَلَى ٱللَّهِ كَذِبًا فَيُسْحِتَكُم بِعَذَابٍ ۖ وَقَدْ خَابَ مَنِ ٱفْتَرَىٰ",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 62,
+      "textUthmani": "فَتَنَـٰزَعُوٓا۟ أَمْرَهُم بَيْنَهُمْ وَأَسَرُّوا۟ ٱلنَّجْوَىٰ",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 63,
+      "textUthmani": "قَالُوٓا۟ إِنْ هَـٰذَٰنِ لَسَـٰحِرَٰنِ يُرِيدَانِ أَن يُخْرِجَاكُم مِّنْ أَرْضِكُم بِسِحْرِهِمَا وَيَذْهَبَا بِطَرِيقَتِكُمُ ٱلْمُثْلَىٰ",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 64,
+      "textUthmani": "فَأَجْمِعُوا۟ كَيْدَكُمْ ثُمَّ ٱئْتُوا۟ صَفًّا ۚ وَقَدْ أَفْلَحَ ٱلْيَوْمَ مَنِ ٱسْتَعْلَىٰ",
+      "pageNumber": 315,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 65,
+      "textUthmani": "قَالُوا۟ يَـٰمُوسَىٰٓ إِمَّآ أَن تُلْقِىَ وَإِمَّآ أَن نَّكُونَ أَوَّلَ مَنْ أَلْقَىٰ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 66,
+      "textUthmani": "قَالَ بَلْ أَلْقُوا۟ ۖ فَإِذَا حِبَالُهُمْ وَعِصِيُّهُمْ يُخَيَّلُ إِلَيْهِ مِن سِحْرِهِمْ أَنَّهَا تَسْعَىٰ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 67,
+      "textUthmani": "فَأَوْجَسَ فِى نَفْسِهِۦ خِيفَةً مُّوسَىٰ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 68,
+      "textUthmani": "قُلْنَا لَا تَخَفْ إِنَّكَ أَنتَ ٱلْأَعْلَىٰ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 69,
+      "textUthmani": "وَأَلْقِ مَا فِى يَمِينِكَ تَلْقَفْ مَا صَنَعُوٓا۟ ۖ إِنَّمَا صَنَعُوا۟ كَيْدُ سَـٰحِرٍ ۖ وَلَا يُفْلِحُ ٱلسَّاحِرُ حَيْثُ أَتَىٰ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 70,
+      "textUthmani": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 71,
+      "textUthmani": "قَالَ ءَامَنتُمْ لَهُۥ قَبْلَ أَنْ ءَاذَنَ لَكُمْ ۖ إِنَّهُۥ لَكَبِيرُكُمُ ٱلَّذِى عَلَّمَكُمُ ٱلسِّحْرَ ۖ فَلَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍ وَلَأُصَلِّبَنَّكُمْ فِى جُذُوعِ ٱلنَّخْلِ وَلَتَعْلَمُنَّ أَيُّنَآ أَشَدُّ عَذَابًا وَأَبْقَىٰ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 72,
+      "textUthmani": "قَالُوا۟ لَن نُّؤْثِرَكَ عَلَىٰ مَا جَآءَنَا مِنَ ٱلْبَيِّنَـٰتِ وَٱلَّذِى فَطَرَنَا ۖ فَٱقْضِ مَآ أَنتَ قَاضٍ ۖ إِنَّمَا تَقْضِى هَـٰذِهِ ٱلْحَيَوٰةَ ٱلدُّنْيَآ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 73,
+      "textUthmani": "إِنَّآ ءَامَنَّا بِرَبِّنَا لِيَغْفِرَ لَنَا خَطَـٰيَـٰنَا وَمَآ أَكْرَهْتَنَا عَلَيْهِ مِنَ ٱلسِّحْرِ ۗ وَٱللَّهُ خَيْرٌ وَأَبْقَىٰٓ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 74,
+      "textUthmani": "إِنَّهُۥ مَن يَأْتِ رَبَّهُۥ مُجْرِمًا فَإِنَّ لَهُۥ جَهَنَّمَ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 75,
+      "textUthmani": "وَمَن يَأْتِهِۦ مُؤْمِنًا قَدْ عَمِلَ ٱلصَّـٰلِحَـٰتِ فَأُو۟لَـٰٓئِكَ لَهُمُ ٱلدَّرَجَـٰتُ ٱلْعُلَىٰ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 76,
+      "textUthmani": "جَنَّـٰتُ عَدْنٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَا ۚ وَذَٰلِكَ جَزَآءُ مَن تَزَكَّىٰ",
+      "pageNumber": 316,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 77,
+      "textUthmani": "وَلَقَدْ أَوْحَيْنَآ إِلَىٰ مُوسَىٰٓ أَنْ أَسْرِ بِعِبَادِى فَٱضْرِبْ لَهُمْ طَرِيقًا فِى ٱلْبَحْرِ يَبَسًا لَّا تَخَـٰفُ دَرَكًا وَلَا تَخْشَىٰ",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 78,
+      "textUthmani": "فَأَتْبَعَهُمْ فِرْعَوْنُ بِجُنُودِهِۦ فَغَشِيَهُم مِّنَ ٱلْيَمِّ مَا غَشِيَهُمْ",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 79,
+      "textUthmani": "وَأَضَلَّ فِرْعَوْنُ قَوْمَهُۥ وَمَا هَدَىٰ",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 80,
+      "textUthmani": "يَـٰبَنِىٓ إِسْرَٰٓءِيلَ قَدْ أَنجَيْنَـٰكُم مِّنْ عَدُوِّكُمْ وَوَٰعَدْنَـٰكُمْ جَانِبَ ٱلطُّورِ ٱلْأَيْمَنَ وَنَزَّلْنَا عَلَيْكُمُ ٱلْمَنَّ وَٱلسَّلْوَىٰ",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 81,
+      "textUthmani": "كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ وَلَا تَطْغَوْا۟ فِيهِ فَيَحِلَّ عَلَيْكُمْ غَضَبِى ۖ وَمَن يَحْلِلْ عَلَيْهِ غَضَبِى فَقَدْ هَوَىٰ",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 82,
+      "textUthmani": "وَإِنِّى لَغَفَّارٌ لِّمَن تَابَ وَءَامَنَ وَعَمِلَ صَـٰلِحًا ثُمَّ ٱهْتَدَىٰ",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 83,
+      "textUthmani": "۞ وَمَآ أَعْجَلَكَ عَن قَوْمِكَ يَـٰمُوسَىٰ",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 84,
+      "textUthmani": "قَالَ هُمْ أُو۟لَآءِ عَلَىٰٓ أَثَرِى وَعَجِلْتُ إِلَيْكَ رَبِّ لِتَرْضَىٰ",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 85,
+      "textUthmani": "قَالَ فَإِنَّا قَدْ فَتَنَّا قَوْمَكَ مِنۢ بَعْدِكَ وَأَضَلَّهُمُ ٱلسَّامِرِىُّ",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 86,
+      "textUthmani": "فَرَجَعَ مُوسَىٰٓ إِلَىٰ قَوْمِهِۦ غَضْبَـٰنَ أَسِفًا ۚ قَالَ يَـٰقَوْمِ أَلَمْ يَعِدْكُمْ رَبُّكُمْ وَعْدًا حَسَنًا ۚ أَفَطَالَ عَلَيْكُمُ ٱلْعَهْدُ أَمْ أَرَدتُّمْ أَن يَحِلَّ عَلَيْكُمْ غَضَبٌ مِّن رَّبِّكُمْ فَأَخْلَفْتُم مَّوْعِدِى",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 87,
+      "textUthmani": "قَالُوا۟ مَآ أَخْلَفْنَا مَوْعِدَكَ بِمَلْكِنَا وَلَـٰكِنَّا حُمِّلْنَآ أَوْزَارًا مِّن زِينَةِ ٱلْقَوْمِ فَقَذَفْنَـٰهَا فَكَذَٰلِكَ أَلْقَى ٱلسَّامِرِىُّ",
+      "pageNumber": 317,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 88,
+      "textUthmani": "فَأَخْرَجَ لَهُمْ عِجْلًا جَسَدًا لَّهُۥ خُوَارٌ فَقَالُوا۟ هَـٰذَآ إِلَـٰهُكُمْ وَإِلَـٰهُ مُوسَىٰ فَنَسِىَ",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 89,
+      "textUthmani": "أَفَلَا يَرَوْنَ أَلَّا يَرْجِعُ إِلَيْهِمْ قَوْلًا وَلَا يَمْلِكُ لَهُمْ ضَرًّا وَلَا نَفْعًا",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 90,
+      "textUthmani": "وَلَقَدْ قَالَ لَهُمْ هَـٰرُونُ مِن قَبْلُ يَـٰقَوْمِ إِنَّمَا فُتِنتُم بِهِۦ ۖ وَإِنَّ رَبَّكُمُ ٱلرَّحْمَـٰنُ فَٱتَّبِعُونِى وَأَطِيعُوٓا۟ أَمْرِى",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 91,
+      "textUthmani": "قَالُوا۟ لَن نَّبْرَحَ عَلَيْهِ عَـٰكِفِينَ حَتَّىٰ يَرْجِعَ إِلَيْنَا مُوسَىٰ",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 92,
+      "textUthmani": "قَالَ يَـٰهَـٰرُونُ مَا مَنَعَكَ إِذْ رَأَيْتَهُمْ ضَلُّوٓا۟",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 93,
+      "textUthmani": "أَلَّا تَتَّبِعَنِ ۖ أَفَعَصَيْتَ أَمْرِى",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 94,
+      "textUthmani": "قَالَ يَبْنَؤُمَّ لَا تَأْخُذْ بِلِحْيَتِى وَلَا بِرَأْسِىٓ ۖ إِنِّى خَشِيتُ أَن تَقُولَ فَرَّقْتَ بَيْنَ بَنِىٓ إِسْرَٰٓءِيلَ وَلَمْ تَرْقُبْ قَوْلِى",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 95,
+      "textUthmani": "قَالَ فَمَا خَطْبُكَ يَـٰسَـٰمِرِىُّ",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 96,
+      "textUthmani": "قَالَ بَصُرْتُ بِمَا لَمْ يَبْصُرُوا۟ بِهِۦ فَقَبَضْتُ قَبْضَةً مِّنْ أَثَرِ ٱلرَّسُولِ فَنَبَذْتُهَا وَكَذَٰلِكَ سَوَّلَتْ لِى نَفْسِى",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 97,
+      "textUthmani": "قَالَ فَٱذْهَبْ فَإِنَّ لَكَ فِى ٱلْحَيَوٰةِ أَن تَقُولَ لَا مِسَاسَ ۖ وَإِنَّ لَكَ مَوْعِدًا لَّن تُخْلَفَهُۥ ۖ وَٱنظُرْ إِلَىٰٓ إِلَـٰهِكَ ٱلَّذِى ظَلْتَ عَلَيْهِ عَاكِفًا ۖ لَّنُحَرِّقَنَّهُۥ ثُمَّ لَنَنسِفَنَّهُۥ فِى ٱلْيَمِّ نَسْفًا",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 98,
+      "textUthmani": "إِنَّمَآ إِلَـٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَـٰهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًا",
+      "pageNumber": 318,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 99,
+      "textUthmani": "كَذَٰلِكَ نَقُصُّ عَلَيْكَ مِنْ أَنۢبَآءِ مَا قَدْ سَبَقَ ۚ وَقَدْ ءَاتَيْنَـٰكَ مِن لَّدُنَّا ذِكْرًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 100,
+      "textUthmani": "مَّنْ أَعْرَضَ عَنْهُ فَإِنَّهُۥ يَحْمِلُ يَوْمَ ٱلْقِيَـٰمَةِ وِزْرًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 101,
+      "textUthmani": "خَـٰلِدِينَ فِيهِ ۖ وَسَآءَ لَهُمْ يَوْمَ ٱلْقِيَـٰمَةِ حِمْلًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 102,
+      "textUthmani": "يَوْمَ يُنفَخُ فِى ٱلصُّورِ ۚ وَنَحْشُرُ ٱلْمُجْرِمِينَ يَوْمَئِذٍ زُرْقًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 103,
+      "textUthmani": "يَتَخَـٰفَتُونَ بَيْنَهُمْ إِن لَّبِثْتُمْ إِلَّا عَشْرًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 104,
+      "textUthmani": "نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ إِذْ يَقُولُ أَمْثَلُهُمْ طَرِيقَةً إِن لَّبِثْتُمْ إِلَّا يَوْمًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 105,
+      "textUthmani": "وَيَسْـَٔلُونَكَ عَنِ ٱلْجِبَالِ فَقُلْ يَنسِفُهَا رَبِّى نَسْفًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 106,
+      "textUthmani": "فَيَذَرُهَا قَاعًا صَفْصَفًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 107,
+      "textUthmani": "لَّا تَرَىٰ فِيهَا عِوَجًا وَلَآ أَمْتًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 108,
+      "textUthmani": "يَوْمَئِذٍ يَتَّبِعُونَ ٱلدَّاعِىَ لَا عِوَجَ لَهُۥ ۖ وَخَشَعَتِ ٱلْأَصْوَاتُ لِلرَّحْمَـٰنِ فَلَا تَسْمَعُ إِلَّا هَمْسًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 109,
+      "textUthmani": "يَوْمَئِذٍ لَّا تَنفَعُ ٱلشَّفَـٰعَةُ إِلَّا مَنْ أَذِنَ لَهُ ٱلرَّحْمَـٰنُ وَرَضِىَ لَهُۥ قَوْلًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 110,
+      "textUthmani": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِهِۦ عِلْمًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 111,
+      "textUthmani": "۞ وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ ۖ وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 112,
+      "textUthmani": "وَمَن يَعْمَلْ مِنَ ٱلصَّـٰلِحَـٰتِ وَهُوَ مُؤْمِنٌ فَلَا يَخَافُ ظُلْمًا وَلَا هَضْمًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 113,
+      "textUthmani": "وَكَذَٰلِكَ أَنزَلْنَـٰهُ قُرْءَانًا عَرَبِيًّا وَصَرَّفْنَا فِيهِ مِنَ ٱلْوَعِيدِ لَعَلَّهُمْ يَتَّقُونَ أَوْ يُحْدِثُ لَهُمْ ذِكْرًا",
+      "pageNumber": 319,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 114,
+      "textUthmani": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 115,
+      "textUthmani": "وَلَقَدْ عَهِدْنَآ إِلَىٰٓ ءَادَمَ مِن قَبْلُ فَنَسِىَ وَلَمْ نَجِدْ لَهُۥ عَزْمًا",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 116,
+      "textUthmani": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 117,
+      "textUthmani": "فَقُلْنَا يَـٰٓـَٔادَمُ إِنَّ هَـٰذَا عَدُوٌّ لَّكَ وَلِزَوْجِكَ فَلَا يُخْرِجَنَّكُمَا مِنَ ٱلْجَنَّةِ فَتَشْقَىٰٓ",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 118,
+      "textUthmani": "إِنَّ لَكَ أَلَّا تَجُوعَ فِيهَا وَلَا تَعْرَىٰ",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 119,
+      "textUthmani": "وَأَنَّكَ لَا تَظْمَؤُا۟ فِيهَا وَلَا تَضْحَىٰ",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 120,
+      "textUthmani": "فَوَسْوَسَ إِلَيْهِ ٱلشَّيْطَـٰنُ قَالَ يَـٰٓـَٔادَمُ هَلْ أَدُلُّكَ عَلَىٰ شَجَرَةِ ٱلْخُلْدِ وَمُلْكٍ لَّا يَبْلَىٰ",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 121,
+      "textUthmani": "فَأَكَلَا مِنْهَا فَبَدَتْ لَهُمَا سَوْءَٰتُهُمَا وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِن وَرَقِ ٱلْجَنَّةِ ۚ وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 122,
+      "textUthmani": "ثُمَّ ٱجْتَبَـٰهُ رَبُّهُۥ فَتَابَ عَلَيْهِ وَهَدَىٰ",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 123,
+      "textUthmani": "قَالَ ٱهْبِطَا مِنْهَا جَمِيعًۢا ۖ بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ فَإِمَّا يَأْتِيَنَّكُم مِّنِّى هُدًى فَمَنِ ٱتَّبَعَ هُدَاىَ فَلَا يَضِلُّ وَلَا يَشْقَىٰ",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 124,
+      "textUthmani": "وَمَنْ أَعْرَضَ عَن ذِكْرِى فَإِنَّ لَهُۥ مَعِيشَةً ضَنكًا وَنَحْشُرُهُۥ يَوْمَ ٱلْقِيَـٰمَةِ أَعْمَىٰ",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 125,
+      "textUthmani": "قَالَ رَبِّ لِمَ حَشَرْتَنِىٓ أَعْمَىٰ وَقَدْ كُنتُ بَصِيرًا",
+      "pageNumber": 320,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 126,
+      "textUthmani": "قَالَ كَذَٰلِكَ أَتَتْكَ ءَايَـٰتُنَا فَنَسِيتَهَا ۖ وَكَذَٰلِكَ ٱلْيَوْمَ تُنسَىٰ",
+      "pageNumber": 321,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 127,
+      "textUthmani": "وَكَذَٰلِكَ نَجْزِى مَنْ أَسْرَفَ وَلَمْ يُؤْمِنۢ بِـَٔايَـٰتِ رَبِّهِۦ ۚ وَلَعَذَابُ ٱلْـَٔاخِرَةِ أَشَدُّ وَأَبْقَىٰٓ",
+      "pageNumber": 321,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 128,
+      "textUthmani": "أَفَلَمْ يَهْدِ لَهُمْ كَمْ أَهْلَكْنَا قَبْلَهُم مِّنَ ٱلْقُرُونِ يَمْشُونَ فِى مَسَـٰكِنِهِمْ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّأُو۟لِى ٱلنُّهَىٰ",
+      "pageNumber": 321,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 129,
+      "textUthmani": "وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِن رَّبِّكَ لَكَانَ لِزَامًا وَأَجَلٌ مُّسَمًّى",
+      "pageNumber": 321,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 130,
+      "textUthmani": "فَٱصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ ٱلشَّمْسِ وَقَبْلَ غُرُوبِهَا ۖ وَمِنْ ءَانَآئِ ٱلَّيْلِ فَسَبِّحْ وَأَطْرَافَ ٱلنَّهَارِ لَعَلَّكَ تَرْضَىٰ",
+      "pageNumber": 321,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 131,
+      "textUthmani": "وَلَا تَمُدَّنَّ عَيْنَيْكَ إِلَىٰ مَا مَتَّعْنَا بِهِۦٓ أَزْوَٰجًا مِّنْهُمْ زَهْرَةَ ٱلْحَيَوٰةِ ٱلدُّنْيَا لِنَفْتِنَهُمْ فِيهِ ۚ وَرِزْقُ رَبِّكَ خَيْرٌ وَأَبْقَىٰ",
+      "pageNumber": 321,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 132,
+      "textUthmani": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَـٰقِبَةُ لِلتَّقْوَىٰ",
+      "pageNumber": 321,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 133,
+      "textUthmani": "وَقَالُوا۟ لَوْلَا يَأْتِينَا بِـَٔايَةٍ مِّن رَّبِّهِۦٓ ۚ أَوَلَمْ تَأْتِهِم بَيِّنَةُ مَا فِى ٱلصُّحُفِ ٱلْأُولَىٰ",
+      "pageNumber": 321,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 134,
+      "textUthmani": "وَلَوْ أَنَّآ أَهْلَكْنَـٰهُم بِعَذَابٍ مِّن قَبْلِهِۦ لَقَالُوا۟ رَبَّنَا لَوْلَآ أَرْسَلْتَ إِلَيْنَا رَسُولًا فَنَتَّبِعَ ءَايَـٰتِكَ مِن قَبْلِ أَن نَّذِلَّ وَنَخْزَىٰ",
+      "pageNumber": 321,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 135,
+      "textUthmani": "قُلْ كُلٌّ مُّتَرَبِّصٌ فَتَرَبَّصُوا۟ ۖ فَسَتَعْلَمُونَ مَنْ أَصْحَـٰبُ ٱلصِّرَٰطِ ٱلسَّوِىِّ وَمَنِ ٱهْتَدَىٰ",
+      "pageNumber": 321,
+      "juzNumber": 16,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "translations": [
+    {
+      "ayahNumber": 1,
+      "sourceId": "tr_diyanet",
+      "text": "Ta, Ha.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "sourceId": "tr_diyanet",
+      "text": "Kuran'ı sana, sıkıntıya düşeşin diye değil, ancak Allah'tan korkanlara bir öğüt ve yeri ve yüce gökleri yaratanın katından bir Kitap olarak indirdik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "sourceId": "tr_diyanet",
+      "text": "Kuran'ı sana, sıkıntıya düşeşin diye değil, ancak Allah'tan korkanlara bir öğüt ve yeri ve yüce gökleri yaratanın katından bir Kitap olarak indirdik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "sourceId": "tr_diyanet",
+      "text": "Kuran'ı sana, sıkıntıya düşeşin diye değil, ancak Allah'tan korkanlara bir öğüt ve yeri ve yüce gökleri yaratanın katından bir Kitap olarak indirdik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "sourceId": "tr_diyanet",
+      "text": "Rahman arşa hükmetmektedir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "sourceId": "tr_diyanet",
+      "text": "Göklerde ve yerde, her ikisi arasında ve toprağın altında bulunanlar O'nundur.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "sourceId": "tr_diyanet",
+      "text": "Sen sözü istersen açığa vur, şüphesiz O gizliyi de, gizlinin gizlisini de bilir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "sourceId": "tr_diyanet",
+      "text": "Allah'tan başka tanrı yoktur, en güzel isimler O'nundur.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 9,
+      "sourceId": "tr_diyanet",
+      "text": "Musa'nın başından geçen olay sana geldi mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 10,
+      "sourceId": "tr_diyanet",
+      "text": "O, bir ateş görmüştü de, ailesine: &quot;Durun, ben bir ateş gördüm, ya ondan size bir kor getirir, ya da ateşin yanında bir yol gösteren bulurum&quot; demişti.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 11,
+      "sourceId": "tr_diyanet",
+      "text": "Musa ateşin yanına gelince: &quot;Ey Musa!&quot; diye seslenildi:",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 12,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Ben şüphesiz senin Rabbinim; ayağındakileri çıkar; çünkü sen, kutsal bir vadi olan Tuva'dasın.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 13,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Ben seni seçtim; artık vahyolunanları dinle.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 14,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Şüphesiz Ben Allah'ım, Benden başka tanrı yoktur; Bana kulluk et; Beni anmak için namaz kıl.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 15,
+      "sourceId": "tr_diyanet",
+      "text": "Herkes işlediğinin karşılığını görsün diye, zamanını gizli tuttuğum kıyamet mutlaka gelecektir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 16,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Buna inanmayan ve hevesine uyan kimse seni ondan alıkoymasın, yoksa helak olursun.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 17,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Ey Musa! Sağ elindeki nedir?&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 18,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;O benim değneğimdir, ona dayanırım, onunla davarıma yaprak silkerim, ondan daha birçok işlerde faydalanırım&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 19,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: &quot;Ey Musa! Bırak onu&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 20,
+      "sourceId": "tr_diyanet",
+      "text": "Bırakınca, değnek hemen, koşan bir yılan oluverdi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 21,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: &quot;Onu al, korkma; biz onu yine eski durumuna çevireceğiz. Daha büyük mucizelerimizi sana göstermemiz için elini koltuğunun altına koy da, diğer bir mucize olarak, kusursuz, bembeyaz çıksın&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 22,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: &quot;Onu al, korkma; biz onu yine eski durumuna çevireceğiz. Daha büyük mucizelerimizi sana göstermemiz için elini koltuğunun altına koy da, diğer bir mucize olarak, kusursuz, bembeyaz çıksın&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 23,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: &quot;Onu al, korkma; biz onu yine eski durumuna çevireceğiz. Daha büyük mucizelerimizi sana göstermemiz için elini koltuğunun altına koy da, diğer bir mucize olarak, kusursuz, bembeyaz çıksın&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 24,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Firavun'a git, doğrusu o azmıştır.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 25,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 26,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 27,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 28,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 29,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 30,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 31,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 32,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 33,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 34,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 35,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 36,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: &quot;Ey Musa! İstediğin sana verildi&quot; dedi, &quot;Zaten sana başka bir defa da iyilikte bulunmuş ve annene vahyedilmesi gerekeni vahyetmiştik: Musa'yı bir sandığa koy da suya bırak; su onu kıyıya atar, Bana da, ona da düşman olan biri onu alır. Ey Musa! Gözümün önünde yetişesin diye seni sevimli kıldım.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 37,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: &quot;Ey Musa! İstediğin sana verildi&quot; dedi, &quot;Zaten sana başka bir defa da iyilikte bulunmuş ve annene vahyedilmesi gerekeni vahyetmiştik: Musa'yı bir sandığa koy da suya bırak; su onu kıyıya atar, Bana da, ona da düşman olan biri onu alır. Ey Musa! Gözümün önünde yetişesin diye seni sevimli kıldım.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 38,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: &quot;Ey Musa! İstediğin sana verildi&quot; dedi, &quot;Zaten sana başka bir defa da iyilikte bulunmuş ve annene vahyedilmesi gerekeni vahyetmiştik: Musa'yı bir sandığa koy da suya bırak; su onu kıyıya atar, Bana da, ona da düşman olan biri onu alır. Ey Musa! Gözümün önünde yetişesin diye seni sevimli kıldım.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 39,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: &quot;Ey Musa! İstediğin sana verildi&quot; dedi, &quot;Zaten sana başka bir defa da iyilikte bulunmuş ve annene vahyedilmesi gerekeni vahyetmiştik: Musa'yı bir sandığa koy da suya bırak; su onu kıyıya atar, Bana da, ona da düşman olan biri onu alır. Ey Musa! Gözümün önünde yetişesin diye seni sevimli kıldım.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 40,
+      "sourceId": "tr_diyanet",
+      "text": "Kızkardeşin Firavun'un sarayına giderek: &quot;Ona bakacak birini size göstereyim mi?&quot; diyordu. Böylece, annen üzülmesin, sevinsin diye, seni ona iade etmiştik. Sen bir cana kıymıştın, seni üzüntüden kurtarmış ve seni birçok musibetlerle denemiştik. Bunun için, Medyen halkı arasında yıllarca kalmıştın. Sonra, ey Musa, peygamberlik görevini yüklenecek bir yaşa gelince dönüp geldin.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 41,
+      "sourceId": "tr_diyanet",
+      "text": "Seni kendim için ayırdım.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 42,
+      "sourceId": "tr_diyanet",
+      "text": "Sen ve kardeşin, ayetlerimle gidin; beni anmakta gevşek davranmayın.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 43,
+      "sourceId": "tr_diyanet",
+      "text": "Firavun'a gidin, doğrusu o azmıştır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 44,
+      "sourceId": "tr_diyanet",
+      "text": "Ona yumuşak söz söyleyin, belki öğüt dinler veya korkar.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 45,
+      "sourceId": "tr_diyanet",
+      "text": "Musa ve kardeşi: &quot;Rabbimiz! Onun bize kötülük etmesinden veya azgınlığının artmasından korkarız&quot; dediler.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 46,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: Korkmayın, dedi; Ben sizinle beraberim; görür ve işitirim. Ona gidin şöyle söyleyin: &quot;Doğrusu biz senin Rabbinin elçileriyiz. İsrailoğullarını bizimle beraber gönder, onlara azabetme; Rabbinden sana bir mucize getirdik; selam, doğru yolda gidene olsun! Doğrusu bize, yalanlayıp sırt çevirene azap edileceği vahyolundu.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 47,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: Korkmayın, dedi; Ben sizinle beraberim; görür ve işitirim. Ona gidin şöyle söyleyin: &quot;Doğrusu biz senin Rabbinin elçileriyiz. İsrailoğullarını bizimle beraber gönder, onlara azabetme; Rabbinden sana bir mucize getirdik; selam, doğru yolda gidene olsun! Doğrusu bize, yalanlayıp sırt çevirene azap edileceği vahyolundu.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 48,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: Korkmayın, dedi; Ben sizinle beraberim; görür ve işitirim. Ona gidin şöyle söyleyin: &quot;Doğrusu biz senin Rabbinin elçileriyiz. İsrailoğullarını bizimle beraber gönder, onlara azabetme; Rabbinden sana bir mucize getirdik; selam, doğru yolda gidene olsun! Doğrusu bize, yalanlayıp sırt çevirene azap edileceği vahyolundu.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 49,
+      "sourceId": "tr_diyanet",
+      "text": "Firavun: &quot;Musa! Rabbiniz kimdir?&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 50,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Rabbimiz, her şeye ayrı bir özellik veren, sonra doğru yola eriştirendir&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 51,
+      "sourceId": "tr_diyanet",
+      "text": "Firavun: &quot;Öyleyse önceki nesillerin durumu ne oluyor?&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 52,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Onların bilgisi Rabbimin katında yazılıdır. Rabbim şaşırmaz ve unutmaz.&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 53,
+      "sourceId": "tr_diyanet",
+      "text": "Sizin için yeryüzünü döşeyen, yollar açan, gökten su indiren O'dur. Biz o su ile türlü türlü, çift çift bitkiler yetiştirdik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 54,
+      "sourceId": "tr_diyanet",
+      "text": "İster yiyin, ister hayvanlarınızı otlatın, onlarda akıl sahipleri için şüphesiz dersler vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 55,
+      "sourceId": "tr_diyanet",
+      "text": "Sizi yerden yarattık, oraya döndüreceğiz, sizi tekrar oradan çıkaracağız.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 56,
+      "sourceId": "tr_diyanet",
+      "text": "And olsun ki Firavun'a bütün delillerimizi gösterdik de yalan sayıp kabulden çekindi ve: &quot;Ey Musa! Sihirbazlığınla bizi yurdumuzdan çıkarmaya mı geldin? Şimdi biz de seninkinin benzeri bir sihri sana göstereceğiz. Bizimle senin aranda bir vakit tayinet ki sen de biz de düz bir yerde bulunalım da caymayalım&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 57,
+      "sourceId": "tr_diyanet",
+      "text": "And olsun ki Firavun'a bütün delillerimizi gösterdik de yalan sayıp kabulden çekindi ve: &quot;Ey Musa! Sihirbazlığınla bizi yurdumuzdan çıkarmaya mı geldin? Şimdi biz de seninkinin benzeri bir sihri sana göstereceğiz. Bizimle senin aranda bir vakit tayinet ki sen de biz de düz bir yerde bulunalım da caymayalım&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 58,
+      "sourceId": "tr_diyanet",
+      "text": "And olsun ki Firavun'a bütün delillerimizi gösterdik de yalan sayıp kabulden çekindi ve: &quot;Ey Musa! Sihirbazlığınla bizi yurdumuzdan çıkarmaya mı geldin? Şimdi biz de seninkinin benzeri bir sihri sana göstereceğiz. Bizimle senin aranda bir vakit tayinet ki sen de biz de düz bir yerde bulunalım da caymayalım&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 59,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Buluşma zamanımız sizin bayram gününüzde, insanların toplandığı kuşluk vaktidir&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 60,
+      "sourceId": "tr_diyanet",
+      "text": "Firavun döndü, tuzaklarını toplayıp o gün geldi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 61,
+      "sourceId": "tr_diyanet",
+      "text": "Musa onlara: &quot;Size yazıklar olsun! Allah'a karşı yalan uydurmayın, yoksa sizi azabla yok eder. Allah'a iftira eden hüsrana uğrar&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 62,
+      "sourceId": "tr_diyanet",
+      "text": "Sihirbazlar işi aralarında tartıştılar ve konuşmalarını gizli tuttular.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 63,
+      "sourceId": "tr_diyanet",
+      "text": "Musa ile Harun'u göstererek: &quot;Bu iki sihirbaz, sihirleriyle sizi yurdunuzdan çıkarmak, sizin en üstün dininizi ortadan kaldırmak istiyorlar; onun için tuzaklarınızı bir araya getirin, sonra sırayla gelin. Bugün üstün gelen başarıya erecektir&quot; dediler.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 64,
+      "sourceId": "tr_diyanet",
+      "text": "Musa ile Harun'u göstererek: &quot;Bu iki sihirbaz, sihirleriyle sizi yurdunuzdan çıkarmak, sizin en üstün dininizi ortadan kaldırmak istiyorlar; onun için tuzaklarınızı bir araya getirin, sonra sırayla gelin. Bugün üstün gelen başarıya erecektir&quot; dediler.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 65,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Ey Musa! Marifetini ya sen ortaya koy, ya da önce biz koyalım&quot; dediler.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 66,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Siz koyun&quot; dedi. Hemen, değnekleri ve ipleri, sihirleri yüzünden, Musa'ya sanki yürüyorlarmış gibi geldi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 67,
+      "sourceId": "tr_diyanet",
+      "text": "Bu yüzden Musa içinde bir korku hissetti.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 68,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Korkma, sen muhakkak daha üstünsün&quot; dedik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 69,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Sağ elindekini at da onların yaptıklarını yutsun, yaptıkları sadece sihirbaz düzenidir. Sihirbaz nereden gelirse gelsin başarı kazanamaz.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 70,
+      "sourceId": "tr_diyanet",
+      "text": "Sonunda sihirbazlar: &quot;Biz Musa ve Harun'un Rabbine inandık&quot; deyip secdeye kapandılar.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 71,
+      "sourceId": "tr_diyanet",
+      "text": "Firavun &quot;Ben size izin vermeden mi O'na inandınız? Doğrusu size sihri öğreten, büyüğünüz odur. And olsun ki, ellerinizi ve ayaklarınızı çaprazlama keseceğim, sizi hurma kütüklerine asacağım. Hangimizin azabının daha çetin ve daha devamlı olduğunu bileceksiniz&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 72,
+      "sourceId": "tr_diyanet",
+      "text": "İman eden sihirbazlar: &quot;Seni, gelen apaçık mucizelere ve bizi yaratana üstün tutmayacağız. Ne hüküm vereceksen ver. Sen, ancak bu dünya hayatına hükmedebilirsin. Doğrusu biz, yanılmalarımızı ve bize zorla yaptırdığın sihri bağışlaması için Rabbimize iman ettik. Allah'ın vereceği mükafat daha iyi ve daha devamlıdır&quot; dediler.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 73,
+      "sourceId": "tr_diyanet",
+      "text": "İman eden sihirbazlar: &quot;Seni, gelen apaçık mucizelere ve bizi yaratana üstün tutmayacağız. Ne hüküm vereceksen ver. Sen, ancak bu dünya hayatına hükmedebilirsin. Doğrusu biz, yanılmalarımızı ve bize zorla yaptırdığın sihri bağışlaması için Rabbimize iman ettik. Allah'ın vereceği mükafat daha iyi ve daha devamlıdır&quot; dediler.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 74,
+      "sourceId": "tr_diyanet",
+      "text": "Rabbine suçlu olarak gelen bilsin ki, cehennem onun içindir. Orada ne ölür, ne yaşar.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 75,
+      "sourceId": "tr_diyanet",
+      "text": "Rabbine inanmış ve yararlı iş yaparak gelenlere, işte onlara, en üstün dereceler, içlerinden ırmaklar akan, içinde temelli kalacakları Adn cennetleri vardır. Bu, arınanların mükafatıdır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 76,
+      "sourceId": "tr_diyanet",
+      "text": "Rabbine inanmış ve yararlı iş yaparak gelenlere, işte onlara, en üstün dereceler, içlerinden ırmaklar akan, içinde temelli kalacakları Adn cennetleri vardır. Bu, arınanların mükafatıdır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 77,
+      "sourceId": "tr_diyanet",
+      "text": "And olsun ki Musa'ya: &quot;Kullarımı geceleyin yürüt, denizde onlara kuru bir yol aç, batmaktan ve düşmanların yetişmesinden korkma, endişe etme&quot; diye vahyettik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 78,
+      "sourceId": "tr_diyanet",
+      "text": "Firavun, ordusuyla onları takip etti, deniz de onları içine alıverdi, hem de ne alış!",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 79,
+      "sourceId": "tr_diyanet",
+      "text": "Firavun, milletini saptırdı, onlara doğru yolu göstermedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 80,
+      "sourceId": "tr_diyanet",
+      "text": "Ey İsrailoğulları! Sizleri düşmanınızdan kurtardık, Tur'un sağ yanını size vadettik ve üzerinize kudret helvasıyla bıldırcın indirdik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 81,
+      "sourceId": "tr_diyanet",
+      "text": "Size verdiğimiz rızıkların temizlerinden yiyin, bunda aşırı gitmeyin ki gazabımı haketmeyesiniz. Gazabımı hakeden kimse muhakkak mahvolur.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 82,
+      "sourceId": "tr_diyanet",
+      "text": "Doğrusu Ben, tevbe edeni, inanıp yararlı iş işleyerek doğru yola gireni bağışlarım.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 83,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Musa! Seni milletinden daha çabuk gelmeye sevkeden nedir?&quot; dedik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 84,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Onlar ardımdadır, Rabbim! Hoşnut olman için Sana acele geldim&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 85,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: &quot;Doğrusu Biz, senden sonra milletini sınadık; Samiri onları saptırdı&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 86,
+      "sourceId": "tr_diyanet",
+      "text": "Musa, milletine kızgın ve üzgün olarak döndü. &quot;Ey milletim! Rabbiniz size güzel bir vaadde bulunmadı mı? Uzun bir zaman mı geçti, yoksa Rabbinizin gazabına mı uğramak istediniz de bana verdiğiniz sözden caydınız?&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 87,
+      "sourceId": "tr_diyanet",
+      "text": "Onlar: &quot;Sana verdiğimiz sözden kendi başımıza caymadık. O milletin ziynet eşyasından bize yükler dolusu taşıtıldı. Biz onları ateşe attık, aynı şekilde Samiri de attı&quot; dediler.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 88,
+      "sourceId": "tr_diyanet",
+      "text": "Bunun üzerine Samiri onlara böğüren bir buzağı heykeli ortaya koydu. O ve adamları: &quot;Bu sizin de Musa'nın da tanrısıdır, ama o unuttu&quot; dediler.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 89,
+      "sourceId": "tr_diyanet",
+      "text": "Görmüyorlar mıydı ki, o heykel onlara ne söz söyleyebilir, ne zarar ve ne de fayda verebilirdi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 90,
+      "sourceId": "tr_diyanet",
+      "text": "And olsun ki, Harun da onlara önceden: &quot;Ey milletim! Siz bu buzağı ile sınanıyorsunuz. Sizin gerçek Rabbiniz Rahman'dır. Bana uyun, emrime itaat edin&quot; demişti.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 91,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Musa bize dönene kadar buna sarılmaktan vazgeçmeyeceğiz&quot; demişlerdi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 92,
+      "sourceId": "tr_diyanet",
+      "text": "Musa gelince: &quot;Harun! Onların sapıttığını görünce seni benim yolumdan gitmekten alıkoyan nedir? Benim emrime karşı mı geldin?&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 93,
+      "sourceId": "tr_diyanet",
+      "text": "Musa gelince: &quot;Harun! Onların sapıttığını görünce seni benim yolumdan gitmekten alıkoyan nedir? Benim emrime karşı mı geldin?&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 94,
+      "sourceId": "tr_diyanet",
+      "text": "Harun: &quot;Ey Annemoğlu! Saçımdan sakalımdan tutma; doğrusu İsrailoğulları arasına ayrılık koydun, sözüme bakmadın demenden korktum&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 95,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Ey Samiri! Ya senin yaptığın nedir?&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 96,
+      "sourceId": "tr_diyanet",
+      "text": "Samiri: &quot;Onların görmedikleri bir şey gördüm ve o sana gelen elçinin bastığı yerden bir avuç avuçladım. Bunu ziynet eşyasının eritildiği potaya attım. Nefsim böyle yaptırdı&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 97,
+      "sourceId": "tr_diyanet",
+      "text": "Musa: &quot;Defol! Doğrusu artık hayatta, &quot;Bana dokunmayın!&quot; demenden başka yapacağın yoktur. Senin için asla kaçamayacağın bir ceza daha vardır. Durup üzerinde titrediğin tanrına bak, onu yakacağız, sonra denize dökeceğiz&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 98,
+      "sourceId": "tr_diyanet",
+      "text": "Sizin Tanrınız, ancak, O'ndan başka tanrı olmayan Allah'tır. İlmi her şeyi içine almıştır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 99,
+      "sourceId": "tr_diyanet",
+      "text": "Geçmiş olayları sana böyle anlatırız. Katımızdan sana da bir Kitap verdik; kim ondan yüz çevirirse bilsin ki kıyamet günü bir günah yükü yüklenecektir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 100,
+      "sourceId": "tr_diyanet",
+      "text": "Geçmiş olayları sana böyle anlatırız. Katımızdan sana da bir Kitap verdik; kim ondan yüz çevirirse bilsin ki kıyamet günü bir günah yükü yüklenecektir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 101,
+      "sourceId": "tr_diyanet",
+      "text": "Devamlı bu günahın azabında kalacaklar. Kıyamet günü onlar için ne kötüdür bu yük!",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 102,
+      "sourceId": "tr_diyanet",
+      "text": "Sura üflendiği gün, işte o gün, suçluları gözleri korkudan göğermiş olarak toplarız.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 103,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Siz dünyada sadece on gün eğleştiniz&quot; diye, aralarında saklı saklı konuşurlar.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 104,
+      "sourceId": "tr_diyanet",
+      "text": "Aralarında konuştuklarını Biz daha iyi biliriz. En akıllıları: &quot;Sadece bir gün eğleştiniz&quot; der.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 105,
+      "sourceId": "tr_diyanet",
+      "text": "Sana dağları sorarlar; de ki: &quot;Rabbim onları ufalayıp savuracak, yerlerini düz, kuru bir toprak haline getirecek; orada ne çukur, ne tümsek göreceksin. O gün, hiçbir tarafa sapmadan bir davetçiye uyarlar. Sesler Rahman'ın heybetinden kısılmıştır; ancak bir fısıltı işitirsin.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 106,
+      "sourceId": "tr_diyanet",
+      "text": "Sana dağları sorarlar; de ki: &quot;Rabbim onları ufalayıp savuracak, yerlerini düz, kuru bir toprak haline getirecek; orada ne çukur, ne tümsek göreceksin. O gün, hiçbir tarafa sapmadan bir davetçiye uyarlar. Sesler Rahman'ın heybetinden kısılmıştır; ancak bir fısıltı işitirsin.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 107,
+      "sourceId": "tr_diyanet",
+      "text": "Sana dağları sorarlar; de ki: &quot;Rabbim onları ufalayıp savuracak, yerlerini düz, kuru bir toprak haline getirecek; orada ne çukur, ne tümsek göreceksin. O gün, hiçbir tarafa sapmadan bir davetçiye uyarlar. Sesler Rahman'ın heybetinden kısılmıştır; ancak bir fısıltı işitirsin.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 108,
+      "sourceId": "tr_diyanet",
+      "text": "Sana dağları sorarlar; de ki: &quot;Rabbim onları ufalayıp savuracak, yerlerini düz, kuru bir toprak haline getirecek; orada ne çukur, ne tümsek göreceksin. O gün, hiçbir tarafa sapmadan bir davetçiye uyarlar. Sesler Rahman'ın heybetinden kısılmıştır; ancak bir fısıltı işitirsin.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 109,
+      "sourceId": "tr_diyanet",
+      "text": "O gün Rahman'ın izin verdiği ve sözünden hoşnut olduğu kimseden başkasının şefaati fayda vermez.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 110,
+      "sourceId": "tr_diyanet",
+      "text": "Allah onların geçmişlerini de, geleceklerini de bilir. Onların hiçbirinin ilmi ise O'nu kuşatamaz.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 111,
+      "sourceId": "tr_diyanet",
+      "text": "İnsanlar, diri ve her an yaratıklarını gözetip duran Allah'a boyun eğmiştir. Yükü zulüm olan kimse ise hüsrana uğramıştır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 112,
+      "sourceId": "tr_diyanet",
+      "text": "İnanmış olarak, yararlı işler işleyen kimse, haksızlıktan ve hakkının yeneceğinden korkmaz.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 113,
+      "sourceId": "tr_diyanet",
+      "text": "İşte Kuran'ı, Arapça okunmak üzere indirdik, onda tehditleri türlü türlü açıkladık ki belki sakınırlar yahut onlara ibret verir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 114,
+      "sourceId": "tr_diyanet",
+      "text": "Gerçek hükümdar olan Allah Yüce'dir. Kuran sana vahyedilirken, vahy bitmezden önce, unutmamak için, tekrarda acele edip durma, &quot;Rabbim! ilmimi artır&quot; de.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 115,
+      "sourceId": "tr_diyanet",
+      "text": "And olsun ki daha önce &quot;Adem'e secde edin&quot; demiştik; İblis'ten başka hepsi secde etmiş, o çekinmişti.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 116,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Ey Adem! Doğrusu bu, senin ve eşinin düşmanıdır. Sakın sizi cennetten çıkarmasın, yoksa bedbaht olursun. Doğrusu cennette ne acıkırsın, ne de çıplak kalırsın; orada ne susarsın ne de güneşin sıcağında kalırsın&quot; dedik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 117,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Ey Adem! Doğrusu bu, senin ve eşinin düşmanıdır. Sakın sizi cennetten çıkarmasın, yoksa bedbaht olursun. Doğrusu cennette ne acıkırsın, ne de çıplak kalırsın; orada ne susarsın ne de güneşin sıcağında kalırsın&quot; dedik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 118,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Ey Adem! Doğrusu bu, senin ve eşinin düşmanıdır. Sakın sizi cennetten çıkarmasın, yoksa bedbaht olursun. Doğrusu cennette ne acıkırsın, ne de çıplak kalırsın; orada ne susarsın ne de güneşin sıcağında kalırsın&quot; dedik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 119,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Ey Adem! Doğrusu bu, senin ve eşinin düşmanıdır. Sakın sizi cennetten çıkarmasın, yoksa bedbaht olursun. Doğrusu cennette ne acıkırsın, ne de çıplak kalırsın; orada ne susarsın ne de güneşin sıcağında kalırsın&quot; dedik.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 120,
+      "sourceId": "tr_diyanet",
+      "text": "Ama şeytan ona vesvese verip: &quot;Ey Adem! Sana sonsuzluk ağacını ve çökmesi olmayan bir saltanatı göstereyim mi?&quot; dedi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 121,
+      "sourceId": "tr_diyanet",
+      "text": "Bunun üzerine ikisi de o ağacın meyvesinden yedi, ayıp yerleri görünüverdi. Cennet yapraklarıyla örtünmeye koyuldular. Adem, Rabbine baş kaldırdı ve yolunu şaşırdı.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 122,
+      "sourceId": "tr_diyanet",
+      "text": "Rabbi yine de onu seçip tevbesini kabul etti, ona doğru yolu gösterdi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 123,
+      "sourceId": "tr_diyanet",
+      "text": "Onlara şöyle dedi: &quot;Birbirinize düşman olarak hepiniz oradan inin. Elbet size Benden bir yol gösteren gelir; Benim yoluma uyan ne sapar ve ne de bedbaht olur.&quot;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 124,
+      "sourceId": "tr_diyanet",
+      "text": "Benim Kitap'ımdan yüz çeviren bilsin ki onun dar bir geçimi olur ve kıyamet günü de onu kör olarak haşrederiz.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 125,
+      "sourceId": "tr_diyanet",
+      "text": "O zaman: &quot;Rabbim! Beni niçin kör olarak haşrettin, oysa ben gören bir kimseydim&quot; der.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 126,
+      "sourceId": "tr_diyanet",
+      "text": "Allah: &quot;Böyledir, ayetlerimiz sana gelmişti de sen onları unutmuştun, bugün de öylece unutulursun&quot; der.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 127,
+      "sourceId": "tr_diyanet",
+      "text": "İşte haddi aşanları, Rabbinin ayetlerine inanmayanları böylece cezalandıracağız. Hem, ahiretin azabı bu dünya azabından daha şiddetli ve daha devamlıdır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 128,
+      "sourceId": "tr_diyanet",
+      "text": "Onları yerlerinde gezdikleri, kendilerinden önce yok etmiş olduğumuz bunca nesiller doğru yola sevketmedi mi? Doğrusu bunlarda akıl sahipleri için ibretler vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 129,
+      "sourceId": "tr_diyanet",
+      "text": "Eğer Rabbinin verilmiş bir sözü ve tayin ettiği bir süre olmasaydı, hemen azaba uğrarlardı.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 130,
+      "sourceId": "tr_diyanet",
+      "text": "Onların dediklerine sabret; güneşin doğmasından ve batmasından önce Rabbini hamd ile tesbih et; gece saatlerinde ve gündüzleri de tesbih et ki Rabbinin rızasına eresin.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 131,
+      "sourceId": "tr_diyanet",
+      "text": "Kendilerini sınamak için, dünya hayatının süsü olarak bol bol geçimlik verdiğimiz kimselere sakın göz dikme, Rabbinin rızkı daha iyi ve daha devamlıdır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 132,
+      "sourceId": "tr_diyanet",
+      "text": "Ehline namaz kılmalarını emret, kendin de onda devamlı ol. Biz senden rızık istemiyoruz, sana rızık veren Biziz. Sonuç Allah'a karşı gelmekten sakınanındır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 133,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Rabbinden bize bir mucize getirseydi ya&quot; derler. Onlara, önceki Kitablarda bulunan belgeler gelmedi mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 134,
+      "sourceId": "tr_diyanet",
+      "text": "Eğer onları ondan önce bir azaba uğratarak yok etseydik: &quot;Rabbimiz! Bize bir peygamber gönderseydin de, alçak ve rezil olmazdan önce ayetlerine uysaydık, olmaz mıydı?&quot; diyeceklerdi.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 135,
+      "sourceId": "tr_diyanet",
+      "text": "De ki: &quot;Herkes gözlemektedir, siz de gözleyin. Şüphesiz düz yolun sahiplerinin kimler olduğunu ve kimlerin doğru yolda bulunduğunu bileceksiniz.&quot;",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "words": [],
+  "tafsirs": []
+}

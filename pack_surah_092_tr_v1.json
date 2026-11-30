@@ -1,0 +1,305 @@
+{
+  "packId": "pack_surah_092_tr",
+  "version": 1,
+  "surahId": 92,
+  "ayahs": [
+    {
+      "ayahNumber": 1,
+      "textUthmani": " وَٱلَّيْلِ إِذَا يَغْشَىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "textUthmani": "وَٱلنَّهَارِ إِذَا تَجَلَّىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "textUthmani": "وَمَا خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "textUthmani": "إِنَّ سَعْيَكُمْ لَشَتَّىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "textUthmani": "فَأَمَّا مَنْ أَعْطَىٰ وَٱتَّقَىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "textUthmani": "وَصَدَّقَ بِٱلْحُسْنَىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "textUthmani": "فَسَنُيَسِّرُهُۥ لِلْيُسْرَىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "textUthmani": "وَأَمَّا مَنۢ بَخِلَ وَٱسْتَغْنَىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 9,
+      "textUthmani": "وَكَذَّبَ بِٱلْحُسْنَىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 10,
+      "textUthmani": "فَسَنُيَسِّرُهُۥ لِلْعُسْرَىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 11,
+      "textUthmani": "وَمَا يُغْنِى عَنْهُ مَالُهُۥٓ إِذَا تَرَدَّىٰٓ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 12,
+      "textUthmani": "إِنَّ عَلَيْنَا لَلْهُدَىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 13,
+      "textUthmani": "وَإِنَّ لَنَا لَلْـَٔاخِرَةَ وَٱلْأُولَىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 14,
+      "textUthmani": "فَأَنذَرْتُكُمْ نَارًا تَلَظَّىٰ",
+      "pageNumber": 595,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 15,
+      "textUthmani": "لَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 16,
+      "textUthmani": "ٱلَّذِى كَذَّبَ وَتَوَلَّىٰ",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 17,
+      "textUthmani": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 18,
+      "textUthmani": "ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 19,
+      "textUthmani": "وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍ تُجْزَىٰٓ",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 20,
+      "textUthmani": "إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 21,
+      "textUthmani": "وَلَسَوْفَ يَرْضَىٰ",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "translations": [
+    {
+      "ayahNumber": 1,
+      "sourceId": "tr_diyanet",
+      "text": "Kararıp ortalığı bürüdüğü zaman geceye and olsun.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "sourceId": "tr_diyanet",
+      "text": "Açılıp aydınlattığı zaman gündüze and olsun.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "sourceId": "tr_diyanet",
+      "text": "Erkeği ve dişiyi yaratana and olsun ki:",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "sourceId": "tr_diyanet",
+      "text": "Doğrusu sizin çalışmalarınız çeşitlidir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "sourceId": "tr_diyanet",
+      "text": "Elinde bulunandan verenin, Allah'a karşı gelmekten sakınanın, en güzel söz olan Allah'ın birliğini doğrulayanın işlerini kolaylaştırırız.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "sourceId": "tr_diyanet",
+      "text": "Elinde bulunandan verenin, Allah'a karşı gelmekten sakınanın, en güzel söz olan Allah'ın birliğini doğrulayanın işlerini kolaylaştırırız.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "sourceId": "tr_diyanet",
+      "text": "Elinde bulunandan verenin, Allah'a karşı gelmekten sakınanın, en güzel söz olan Allah'ın birliğini doğrulayanın işlerini kolaylaştırırız.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "sourceId": "tr_diyanet",
+      "text": "Ama, cimrilik eden, kendini Allah'tan müstağni sayan, en güzel sözü yalanlayan kimsenin güçlüğe uğramasını kolaylaştırırız.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 9,
+      "sourceId": "tr_diyanet",
+      "text": "Ama, cimrilik eden, kendini Allah'tan müstağni sayan, en güzel sözü yalanlayan kimsenin güçlüğe uğramasını kolaylaştırırız.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 10,
+      "sourceId": "tr_diyanet",
+      "text": "Ama, cimrilik eden, kendini Allah'tan müstağni sayan, en güzel sözü yalanlayan kimsenin güçlüğe uğramasını kolaylaştırırız.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 11,
+      "sourceId": "tr_diyanet",
+      "text": "O kimse ölüp ateşe yuvarlandığı zaman, malı ona fayda vermez.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 12,
+      "sourceId": "tr_diyanet",
+      "text": "Bize düşen sadece doğru yolu göstermektir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 13,
+      "sourceId": "tr_diyanet",
+      "text": "Şüphesiz ahiret de, dünya da Bizimdir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 14,
+      "sourceId": "tr_diyanet",
+      "text": "Sizi alevler saçan ateşle uyardım;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 15,
+      "sourceId": "tr_diyanet",
+      "text": "Oraya, yalanlayıp yüz çevirmiş olan o en azgından başkası yaslanmaz.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 16,
+      "sourceId": "tr_diyanet",
+      "text": "Oraya, yalanlayıp yüz çevirmiş olan o en azgından başkası yaslanmaz.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 17,
+      "sourceId": "tr_diyanet",
+      "text": "Arınmak için malını veren, en çok sakınan kimse ise ondan uzak tutulur.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 18,
+      "sourceId": "tr_diyanet",
+      "text": "Arınmak için malını veren, en çok sakınan kimse ise ondan uzak tutulur.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 19,
+      "sourceId": "tr_diyanet",
+      "text": "O yaptığı iyiliği birinden karşılık görmek için değil, ancak yüce Rabbinin hoşnudluğunu (rızasını) gözeterek yapmıştır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 20,
+      "sourceId": "tr_diyanet",
+      "text": "O yaptığı iyiliği birinden karşılık görmek için değil, ancak yüce Rabbinin hoşnudluğunu (rızasını) gözeterek yapmıştır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 21,
+      "sourceId": "tr_diyanet",
+      "text": "Elbette kendisi de hoşnut (razı) olacaktır.",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "words": [],
+  "tafsirs": []
+}

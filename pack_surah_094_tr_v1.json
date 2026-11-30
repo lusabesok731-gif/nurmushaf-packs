@@ -1,0 +1,123 @@
+{
+  "packId": "pack_surah_094_tr",
+  "version": 1,
+  "surahId": 94,
+  "ayahs": [
+    {
+      "ayahNumber": 1,
+      "textUthmani": " أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "textUthmani": "وَوَضَعْنَا عَنكَ وِزْرَكَ",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "textUthmani": "ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "textUthmani": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "textUthmani": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "textUthmani": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "textUthmani": "فَإِذَا فَرَغْتَ فَٱنصَبْ",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "textUthmani": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+      "pageNumber": 596,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "translations": [
+    {
+      "ayahNumber": 1,
+      "sourceId": "tr_diyanet",
+      "text": "Senin gönlünü açmadık mı?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "sourceId": "tr_diyanet",
+      "text": "Belini büken yükünü üzerinden almadık mı?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "sourceId": "tr_diyanet",
+      "text": "Belini büken yükünü üzerinden almadık mı?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "sourceId": "tr_diyanet",
+      "text": "Senin şanını yükseltmedik mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "sourceId": "tr_diyanet",
+      "text": "Elbette güçlükle beraber şüphesiz bir kolaylık vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "sourceId": "tr_diyanet",
+      "text": "Gerçekten, güçlükle beraber bir kolaylık vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyse, bir işi bitirince diğerine giriş;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "sourceId": "tr_diyanet",
+      "text": "Ve ümit edeceğini yalnız Rabbinden iste.",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "words": [],
+  "tafsirs": []
+}

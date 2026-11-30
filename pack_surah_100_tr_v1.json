@@ -1,0 +1,165 @@
+{
+  "packId": "pack_surah_100_tr",
+  "version": 1,
+  "surahId": 100,
+  "ayahs": [
+    {
+      "ayahNumber": 1,
+      "textUthmani": " وَٱلْعَـٰدِيَـٰتِ ضَبْحًا",
+      "pageNumber": 599,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "textUthmani": "فَٱلْمُورِيَـٰتِ قَدْحًا",
+      "pageNumber": 599,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "textUthmani": "فَٱلْمُغِيرَٰتِ صُبْحًا",
+      "pageNumber": 599,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "textUthmani": "فَأَثَرْنَ بِهِۦ نَقْعًا",
+      "pageNumber": 599,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "textUthmani": "فَوَسَطْنَ بِهِۦ جَمْعًا",
+      "pageNumber": 599,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "textUthmani": "إِنَّ ٱلْإِنسَـٰنَ لِرَبِّهِۦ لَكَنُودٌ",
+      "pageNumber": 599,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "textUthmani": "وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ",
+      "pageNumber": 599,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "textUthmani": "وَإِنَّهُۥ لِحُبِّ ٱلْخَيْرِ لَشَدِيدٌ",
+      "pageNumber": 599,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 9,
+      "textUthmani": "۞ أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِى ٱلْقُبُورِ",
+      "pageNumber": 599,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 10,
+      "textUthmani": "وَحُصِّلَ مَا فِى ٱلصُّدُورِ",
+      "pageNumber": 600,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 11,
+      "textUthmani": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ",
+      "pageNumber": 600,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "translations": [
+    {
+      "ayahNumber": 1,
+      "sourceId": "tr_diyanet",
+      "text": "And olsun Allah yolunda koştukça koşanlara;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "sourceId": "tr_diyanet",
+      "text": "And olsun kıvılcımlar saçanlara;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "sourceId": "tr_diyanet",
+      "text": "Sabah sabah akına çıkanlara;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "sourceId": "tr_diyanet",
+      "text": "Ve tozu dumana katanlara;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "sourceId": "tr_diyanet",
+      "text": "Düşman topluluğunun içine dalanlara ki:",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "sourceId": "tr_diyanet",
+      "text": "İnsan gerçekten Rabbine karşı pek nankördür.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "sourceId": "tr_diyanet",
+      "text": "Doğrusu kendisi de bunların hepsine şahittir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "sourceId": "tr_diyanet",
+      "text": "Gerçekten mala da pek düşkündür.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 9,
+      "sourceId": "tr_diyanet",
+      "text": "İnsan, kabirlerde bulunanların çıkarılacağı ve kalblerde olanların ortaya konulacağı bir zamanın geleceğini bilmez mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 10,
+      "sourceId": "tr_diyanet",
+      "text": "İnsan, kabirlerde bulunanların çıkarılacağı ve kalblerde olanların ortaya konulacağı bir zamanın geleceğini bilmez mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 11,
+      "sourceId": "tr_diyanet",
+      "text": "Doğrusu Rableri o gün onların her şeyinden haberdardır.",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "words": [],
+  "tafsirs": []
+}

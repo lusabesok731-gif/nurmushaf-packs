@@ -1,0 +1,918 @@
+{
+  "version": 1,
+  "surahCount": 114,
+  "packs": [
+    {
+      "packId": "pack_surah_001_tr",
+      "surahId": 1,
+      "version": 1,
+      "filename": "pack_surah_001_tr_v1.json",
+      "sizeBytes": 3129,
+      "sha256": "e65b13e15b996ff671c7bd8d032e96bbdd5cdd36d75d53c52376b17fba0258e7"
+    },
+    {
+      "packId": "pack_surah_002_tr",
+      "surahId": 2,
+      "version": 1,
+      "filename": "pack_surah_002_tr_v1.json",
+      "sizeBytes": 257843,
+      "sha256": "dede1bc45e7432f6305f0866231bbf901e71547fc7783bb4b13f1bb4a9d8a571"
+    },
+    {
+      "packId": "pack_surah_003_tr",
+      "surahId": 3,
+      "version": 1,
+      "filename": "pack_surah_003_tr_v1.json",
+      "sizeBytes": 161137,
+      "sha256": "472a0ece84cef67c6116df937597e5a3fe9eabf1343a2a4c7deb867744ed80ee"
+    },
+    {
+      "packId": "pack_surah_004_tr",
+      "surahId": 4,
+      "version": 1,
+      "filename": "pack_surah_004_tr_v1.json",
+      "sizeBytes": 160717,
+      "sha256": "f84d3407acf4a445d3ca5385363a524dc0bbb20759ba8cb16cd9fa044f76a037"
+    },
+    {
+      "packId": "pack_surah_005_tr",
+      "surahId": 5,
+      "version": 1,
+      "filename": "pack_surah_005_tr_v1.json",
+      "sizeBytes": 114445,
+      "sha256": "cf4047ead3ac093bc4867c7972c430440731a4e005f32940d0804349d06c83aa"
+    },
+    {
+      "packId": "pack_surah_006_tr",
+      "surahId": 6,
+      "version": 1,
+      "filename": "pack_surah_006_tr_v1.json",
+      "sizeBytes": 136581,
+      "sha256": "4b7310d868acf3e6810aa7aad49bc82e53b8d607d31a348b11227e27af407037"
+    },
+    {
+      "packId": "pack_surah_007_tr",
+      "surahId": 7,
+      "version": 1,
+      "filename": "pack_surah_007_tr_v1.json",
+      "sizeBytes": 164187,
+      "sha256": "b04b54d7ee8d50323eb01fdbc49f9e82fc0ee7a6093298c5f27015f54d561799"
+    },
+    {
+      "packId": "pack_surah_008_tr",
+      "surahId": 8,
+      "version": 1,
+      "filename": "pack_surah_008_tr_v1.json",
+      "sizeBytes": 59871,
+      "sha256": "083741026f8371dadfc9074738f0a1ce942921234f3bd46c14d2673f927e07b1"
+    },
+    {
+      "packId": "pack_surah_009_tr",
+      "surahId": 9,
+      "version": 1,
+      "filename": "pack_surah_009_tr_v1.json",
+      "sizeBytes": 110622,
+      "sha256": "4f0ce3df67e819b333b0c560227aac7735b0e63c5f7d5cb3f3a36697302c91fe"
+    },
+    {
+      "packId": "pack_surah_010_tr",
+      "surahId": 10,
+      "version": 1,
+      "filename": "pack_surah_010_tr_v1.json",
+      "sizeBytes": 84046,
+      "sha256": "314f973877f0c53859b6871e481842e876997463d6fc0de607724ddce81948c2"
+    },
+    {
+      "packId": "pack_surah_011_tr",
+      "surahId": 11,
+      "version": 1,
+      "filename": "pack_surah_011_tr_v1.json",
+      "sizeBytes": 95037,
+      "sha256": "4ec97dc2ad5e636af9d81fddf864273e95b91fdb6b8fe8d8f7a6d06b5961c762"
+    },
+    {
+      "packId": "pack_surah_012_tr",
+      "surahId": 12,
+      "version": 1,
+      "filename": "pack_surah_012_tr_v1.json",
+      "sizeBytes": 84902,
+      "sha256": "fef6e4b2c0f0526d668ec7b23a150447d242f499a6491a68add9ad4bbe6d49da"
+    },
+    {
+      "packId": "pack_surah_013_tr",
+      "surahId": 13,
+      "version": 1,
+      "filename": "pack_surah_013_tr_v1.json",
+      "sizeBytes": 37945,
+      "sha256": "dd6765a42b1532ca636fbefbd8ed97d5a6df323df13eceae4a256daae30bae5a"
+    },
+    {
+      "packId": "pack_surah_014_tr",
+      "surahId": 14,
+      "version": 1,
+      "filename": "pack_surah_014_tr_v1.json",
+      "sizeBytes": 40712,
+      "sha256": "b358b12b69242aba795f0d06cc76779123c975ce495a03e6cc49b55c61a825d2"
+    },
+    {
+      "packId": "pack_surah_015_tr",
+      "surahId": 15,
+      "version": 1,
+      "filename": "pack_surah_015_tr_v1.json",
+      "sizeBytes": 53397,
+      "sha256": "0f9277432a4de0236fa7189ac9d65a54f6f73f13790db4b362488f8d5bd2d5c0"
+    },
+    {
+      "packId": "pack_surah_016_tr",
+      "surahId": 16,
+      "version": 1,
+      "filename": "pack_surah_016_tr_v1.json",
+      "sizeBytes": 91197,
+      "sha256": "53a10292bc48942c4691d0492db95b5497a6c0c318601972285061297ba83c3f"
+    },
+    {
+      "packId": "pack_surah_017_tr",
+      "surahId": 17,
+      "version": 1,
+      "filename": "pack_surah_017_tr_v1.json",
+      "sizeBytes": 78652,
+      "sha256": "9380fd22fe4d5db324988c4d59f85b2e8bc2ae7d6c57957b109dab2909ae8221"
+    },
+    {
+      "packId": "pack_surah_018_tr",
+      "surahId": 18,
+      "version": 1,
+      "filename": "pack_surah_018_tr_v1.json",
+      "sizeBytes": 83557,
+      "sha256": "5322239d7eeb00e308f1974ca0f770a8595ed8118e81c2d38aa768fcfce8b59d"
+    },
+    {
+      "packId": "pack_surah_019_tr",
+      "surahId": 19,
+      "version": 1,
+      "filename": "pack_surah_019_tr_v1.json",
+      "sizeBytes": 59719,
+      "sha256": "135f2927abd32c0740e39f85e786292b8deaf1c1edfeb732714aee2c6a3adaed"
+    },
+    {
+      "packId": "pack_surah_020_tr",
+      "surahId": 20,
+      "version": 1,
+      "filename": "pack_surah_020_tr_v1.json",
+      "sizeBytes": 87272,
+      "sha256": "8bb3ec6ab300addd156f030438b7698b34e6cc56ed107dfee120fefa2a4fbbdd"
+    },
+    {
+      "packId": "pack_surah_021_tr",
+      "surahId": 21,
+      "version": 1,
+      "filename": "pack_surah_021_tr_v1.json",
+      "sizeBytes": 69014,
+      "sha256": "789138c509376f9febebbf4c6472d42995864154e164815d9316765a7f1be107"
+    },
+    {
+      "packId": "pack_surah_022_tr",
+      "surahId": 22,
+      "version": 1,
+      "filename": "pack_surah_022_tr_v1.json",
+      "sizeBytes": 60994,
+      "sha256": "e3b4eb2b55595a26197fc43990081f53989b6b3de22558e7e0754fbc8d1d4a14"
+    },
+    {
+      "packId": "pack_surah_023_tr",
+      "surahId": 23,
+      "version": 1,
+      "filename": "pack_surah_023_tr_v1.json",
+      "sizeBytes": 69908,
+      "sha256": "5641bfc2848d5204dc7c81cbcf2a76673e832507d9a9ba53c95c74b385a00a47"
+    },
+    {
+      "packId": "pack_surah_024_tr",
+      "surahId": 24,
+      "version": 1,
+      "filename": "pack_surah_024_tr_v1.json",
+      "sizeBytes": 57136,
+      "sha256": "47983695149dd5086d3849c57ccafe179d6a5d740ebf4ad87842423fbd523098"
+    },
+    {
+      "packId": "pack_surah_025_tr",
+      "surahId": 25,
+      "version": 1,
+      "filename": "pack_surah_025_tr_v1.json",
+      "sizeBytes": 50315,
+      "sha256": "6ba788f9a66885647429fc64aa347b4b70ba41fd57776433cf5ede8f7995427f"
+    },
+    {
+      "packId": "pack_surah_026_tr",
+      "surahId": 26,
+      "version": 1,
+      "filename": "pack_surah_026_tr_v1.json",
+      "sizeBytes": 142182,
+      "sha256": "3f05ec2afa7291b56959792960d2e39f6abb5deeae9b095f9b2a5f8f91257767"
+    },
+    {
+      "packId": "pack_surah_027_tr",
+      "surahId": 27,
+      "version": 1,
+      "filename": "pack_surah_027_tr_v1.json",
+      "sizeBytes": 66412,
+      "sha256": "4561a7651b2a6b6f339caea7fccd923e96560f7fc7a63615b6fabd6dcec8dfed"
+    },
+    {
+      "packId": "pack_surah_028_tr",
+      "surahId": 28,
+      "version": 1,
+      "filename": "pack_surah_028_tr_v1.json",
+      "sizeBytes": 67103,
+      "sha256": "78e95ff3709eaa78898a5ec0a01bc7045aff20c86e24d22edb834695053e5418"
+    },
+    {
+      "packId": "pack_surah_029_tr",
+      "surahId": 29,
+      "version": 1,
+      "filename": "pack_surah_029_tr_v1.json",
+      "sizeBytes": 50678,
+      "sha256": "1fe84135e496af14b08999f47225a16c6321ac1b8bed09c9fc803aa69103d7fa"
+    },
+    {
+      "packId": "pack_surah_030_tr",
+      "surahId": 30,
+      "version": 1,
+      "filename": "pack_surah_030_tr_v1.json",
+      "sizeBytes": 42917,
+      "sha256": "e55c88e456346150e466959fd2759830db9d0cc8a51979d47b061c8ad50bf842"
+    },
+    {
+      "packId": "pack_surah_031_tr",
+      "surahId": 31,
+      "version": 1,
+      "filename": "pack_surah_031_tr_v1.json",
+      "sizeBytes": 25256,
+      "sha256": "6f5d94d47293b364872a62fc3a547d9c85421172754135c8c7000ae199cf6dde"
+    },
+    {
+      "packId": "pack_surah_032_tr",
+      "surahId": 32,
+      "version": 1,
+      "filename": "pack_surah_032_tr_v1.json",
+      "sizeBytes": 20253,
+      "sha256": "c1a3bebf5d4b5e8d0a4bbf0ff91616222053763d149e5667b9eea65e3a15c969"
+    },
+    {
+      "packId": "pack_surah_033_tr",
+      "surahId": 33,
+      "version": 1,
+      "filename": "pack_surah_033_tr_v1.json",
+      "sizeBytes": 60305,
+      "sha256": "52ab7ada90fc1f3049c732eb608242c7b9f49f24e1324a10b3b2bbaef9c1c639"
+    },
+    {
+      "packId": "pack_surah_034_tr",
+      "surahId": 34,
+      "version": 1,
+      "filename": "pack_surah_034_tr_v1.json",
+      "sizeBytes": 41992,
+      "sha256": "1cc8172f2001e4ab74e8c90e935f235eabc1fe78faaa1be408f4cc20d379422c"
+    },
+    {
+      "packId": "pack_surah_035_tr",
+      "surahId": 35,
+      "version": 1,
+      "filename": "pack_surah_035_tr_v1.json",
+      "sizeBytes": 35561,
+      "sha256": "7697357420a841dcee767b23c6688fc7bb48217592721e03db6586df7ba010f2"
+    },
+    {
+      "packId": "pack_surah_036_tr",
+      "surahId": 36,
+      "version": 1,
+      "filename": "pack_surah_036_tr_v1.json",
+      "sizeBytes": 46972,
+      "sha256": "c15b4bd1177e8968774ea99a01b20d9116547d817ca9b407266f0b80889db302"
+    },
+    {
+      "packId": "pack_surah_037_tr",
+      "surahId": 37,
+      "version": 1,
+      "filename": "pack_surah_037_tr_v1.json",
+      "sizeBytes": 88162,
+      "sha256": "33c2727bb7a63bc624152505876b1f9eb18d419ef5153f20615aa72293f3bbd1"
+    },
+    {
+      "packId": "pack_surah_038_tr",
+      "surahId": 38,
+      "version": 1,
+      "filename": "pack_surah_038_tr_v1.json",
+      "sizeBytes": 51265,
+      "sha256": "ac74ff080e92d74d9069dc3cbf1e09bb45769181405edd0280df471fdd4d79b4"
+    },
+    {
+      "packId": "pack_surah_039_tr",
+      "surahId": 39,
+      "version": 1,
+      "filename": "pack_surah_039_tr_v1.json",
+      "sizeBytes": 55886,
+      "sha256": "07243ddad79a63449b0b38a8846d47998b56d5824e072d0911cad287908b6299"
+    },
+    {
+      "packId": "pack_surah_040_tr",
+      "surahId": 40,
+      "version": 1,
+      "filename": "pack_surah_040_tr_v1.json",
+      "sizeBytes": 61284,
+      "sha256": "16d33a6a6bbe8d44eeb828ba7501cb0ead5ce6d23c11561e9e10aa3a932517b6"
+    },
+    {
+      "packId": "pack_surah_041_tr",
+      "surahId": 41,
+      "version": 1,
+      "filename": "pack_surah_041_tr_v1.json",
+      "sizeBytes": 41278,
+      "sha256": "c802318b5a2fe8b18686f1aa7167efeae2de34ba367704ad49cd4c52723ddf7c"
+    },
+    {
+      "packId": "pack_surah_042_tr",
+      "surahId": 42,
+      "version": 1,
+      "filename": "pack_surah_042_tr_v1.json",
+      "sizeBytes": 40744,
+      "sha256": "26914bd4c8ed62f894b7782ed6d3d343d726e1281fb0784a13c8b24565de0832"
+    },
+    {
+      "packId": "pack_surah_043_tr",
+      "surahId": 43,
+      "version": 1,
+      "filename": "pack_surah_043_tr_v1.json",
+      "sizeBytes": 54126,
+      "sha256": "0c34c9aa367028c00d71f2e1a76032305a0cd23e58753db14dff14c9d2535e7e"
+    },
+    {
+      "packId": "pack_surah_044_tr",
+      "surahId": 44,
+      "version": 1,
+      "filename": "pack_surah_044_tr_v1.json",
+      "sizeBytes": 31721,
+      "sha256": "aeea956be73ab3faa1727e3e2e051120e9f34f49617c59deccf06003f332a68c"
+    },
+    {
+      "packId": "pack_surah_045_tr",
+      "surahId": 45,
+      "version": 1,
+      "filename": "pack_surah_045_tr_v1.json",
+      "sizeBytes": 25591,
+      "sha256": "92c6ba05cf326e27f3130740291a5d8bfd47d60f4f044804c1e8d9f13a1253e7"
+    },
+    {
+      "packId": "pack_surah_046_tr",
+      "surahId": 46,
+      "version": 1,
+      "filename": "pack_surah_046_tr_v1.json",
+      "sizeBytes": 30035,
+      "sha256": "033bcf818f0156ff5d299e874f6f45b9dc9df9a26bd137149b31a8e6a6baffe6"
+    },
+    {
+      "packId": "pack_surah_047_tr",
+      "surahId": 47,
+      "version": 1,
+      "filename": "pack_surah_047_tr_v1.json",
+      "sizeBytes": 28136,
+      "sha256": "ad8a03a1eb1a54737e184c62da81d140e668b658cfd398c7cbd207ca78cc950d"
+    },
+    {
+      "packId": "pack_surah_048_tr",
+      "surahId": 48,
+      "version": 1,
+      "filename": "pack_surah_048_tr_v1.json",
+      "sizeBytes": 25902,
+      "sha256": "df7e34df1e38c7340aff3cd15ede78033e577151366c28216a95a0f013ac876c"
+    },
+    {
+      "packId": "pack_surah_049_tr",
+      "surahId": 49,
+      "version": 1,
+      "filename": "pack_surah_049_tr_v1.json",
+      "sizeBytes": 16016,
+      "sha256": "03095342211544fa440df20f560a1050e93c0745f498be948feb730962448be1"
+    },
+    {
+      "packId": "pack_surah_050_tr",
+      "surahId": 50,
+      "version": 1,
+      "filename": "pack_surah_050_tr_v1.json",
+      "sizeBytes": 26609,
+      "sha256": "0d982940d1b76d61481a59f2e9c8290711573ed9ba1135912ed61a54b027e828"
+    },
+    {
+      "packId": "pack_surah_051_tr",
+      "surahId": 51,
+      "version": 1,
+      "filename": "pack_surah_051_tr_v1.json",
+      "sizeBytes": 31345,
+      "sha256": "bf692801358a79db3acd403805ed303f44179449f5eeb1fd077814e192076465"
+    },
+    {
+      "packId": "pack_surah_052_tr",
+      "surahId": 52,
+      "version": 1,
+      "filename": "pack_surah_052_tr_v1.json",
+      "sizeBytes": 27207,
+      "sha256": "b6bfc101723c65c3702f7f0daac9a2d2bb77aa57fbe5bb06b6b821a839b177ed"
+    },
+    {
+      "packId": "pack_surah_053_tr",
+      "surahId": 53,
+      "version": 1,
+      "filename": "pack_surah_053_tr_v1.json",
+      "sizeBytes": 30161,
+      "sha256": "b46377607e17f97f21f120d84b0cbfc0457076c2436e44ab6204deb761100d1c"
+    },
+    {
+      "packId": "pack_surah_054_tr",
+      "surahId": 54,
+      "version": 1,
+      "filename": "pack_surah_054_tr_v1.json",
+      "sizeBytes": 28696,
+      "sha256": "f3279f9546f53aec630201240ddd4dbafbbc21af15683aa85cbb1a58d5fc1946"
+    },
+    {
+      "packId": "pack_surah_055_tr",
+      "surahId": 55,
+      "version": 1,
+      "filename": "pack_surah_055_tr_v1.json",
+      "sizeBytes": 35782,
+      "sha256": "bf286bf1f3e28e225a112137569430da290c20df3531b3cd0ac5fae5f3f25f69"
+    },
+    {
+      "packId": "pack_surah_056_tr",
+      "surahId": 56,
+      "version": 1,
+      "filename": "pack_surah_056_tr_v1.json",
+      "sizeBytes": 47780,
+      "sha256": "112d66df9bd74183c7b93f380ebe957a8197674f94100662da131af4fdaef7d1"
+    },
+    {
+      "packId": "pack_surah_057_tr",
+      "surahId": 57,
+      "version": 1,
+      "filename": "pack_surah_057_tr_v1.json",
+      "sizeBytes": 25405,
+      "sha256": "e6c22f12abbd0da2cfe8a92fa1c44d21ccff9298dcdd760a0da58427e1a379d0"
+    },
+    {
+      "packId": "pack_surah_058_tr",
+      "surahId": 58,
+      "version": 1,
+      "filename": "pack_surah_058_tr_v1.json",
+      "sizeBytes": 20375,
+      "sha256": "660213f8a13ac7390d17569db5bd3f3aa4949650b6a2df3657ef0b9e24c8f7c3"
+    },
+    {
+      "packId": "pack_surah_059_tr",
+      "surahId": 59,
+      "version": 1,
+      "filename": "pack_surah_059_tr_v1.json",
+      "sizeBytes": 20391,
+      "sha256": "30cf65dff3dd7e0abda16be4b7e1026cac46a2b575554c9dcbec8fcbe4cd5c37"
+    },
+    {
+      "packId": "pack_surah_060_tr",
+      "surahId": 60,
+      "version": 1,
+      "filename": "pack_surah_060_tr_v1.json",
+      "sizeBytes": 14401,
+      "sha256": "d730e4eced9226d7869f683500cac7a1a06dd57fa7551c3777c300e0db0c402f"
+    },
+    {
+      "packId": "pack_surah_061_tr",
+      "surahId": 61,
+      "version": 1,
+      "filename": "pack_surah_061_tr_v1.json",
+      "sizeBytes": 10644,
+      "sha256": "7e5b1ddc7b510561e623e687ab03c92b453e7cb8447a40e7eb99df6d6ca24fe7"
+    },
+    {
+      "packId": "pack_surah_062_tr",
+      "surahId": 62,
+      "version": 1,
+      "filename": "pack_surah_062_tr_v1.json",
+      "sizeBytes": 8382,
+      "sha256": "cd3bbb0c965d8b8f7ce201686a8478f0bca15c67a69aa993d3b1cb5fb39a97c8"
+    },
+    {
+      "packId": "pack_surah_063_tr",
+      "surahId": 63,
+      "version": 1,
+      "filename": "pack_surah_063_tr_v1.json",
+      "sizeBytes": 8766,
+      "sha256": "48cbfbaa7c02d5f502a34fd9fa9492e5e9fe812b1edbfc5d5cedcd34c52d693e"
+    },
+    {
+      "packId": "pack_surah_064_tr",
+      "surahId": 64,
+      "version": 1,
+      "filename": "pack_surah_064_tr_v1.json",
+      "sizeBytes": 12848,
+      "sha256": "c43a3d0f94c9119558ee77f8fa48d4b9663193bdd51869a9d06b87729daf2681"
+    },
+    {
+      "packId": "pack_surah_065_tr",
+      "surahId": 65,
+      "version": 1,
+      "filename": "pack_surah_065_tr_v1.json",
+      "sizeBytes": 12361,
+      "sha256": "68e2dc9c7e4ac8ef62f7a0e7cebd690f3d662abf1267cd4433bd1756f777ef3e"
+    },
+    {
+      "packId": "pack_surah_066_tr",
+      "surahId": 66,
+      "version": 1,
+      "filename": "pack_surah_066_tr_v1.json",
+      "sizeBytes": 11213,
+      "sha256": "b96541ef282c85dddd25823838aab5eff0d42a9e62fa543ca7170d94b4b73b31"
+    },
+    {
+      "packId": "pack_surah_067_tr",
+      "surahId": 67,
+      "version": 1,
+      "filename": "pack_surah_067_tr_v1.json",
+      "sizeBytes": 18342,
+      "sha256": "04588a2c889503ff75e3dc4e2e2849d2a40cf6ae29fac83a76cf485dac21724b"
+    },
+    {
+      "packId": "pack_surah_068_tr",
+      "surahId": 68,
+      "version": 1,
+      "filename": "pack_surah_068_tr_v1.json",
+      "sizeBytes": 27352,
+      "sha256": "96efea59bcbb79750230447616fef894edd9a9a25cc7ff6ab2e4c262489d360c"
+    },
+    {
+      "packId": "pack_surah_069_tr",
+      "surahId": 69,
+      "version": 1,
+      "filename": "pack_surah_069_tr_v1.json",
+      "sizeBytes": 25886,
+      "sha256": "8b37e2166978222644b59b3723316c5217dd77af3028b1f1fd7e1bee9f4097aa"
+    },
+    {
+      "packId": "pack_surah_070_tr",
+      "surahId": 70,
+      "version": 1,
+      "filename": "pack_surah_070_tr_v1.json",
+      "sizeBytes": 22659,
+      "sha256": "056ed0acc03c77f7829a4d7c83af365e246d1b664faeee0f93d1d3d20c1c25b2"
+    },
+    {
+      "packId": "pack_surah_071_tr",
+      "surahId": 71,
+      "version": 1,
+      "filename": "pack_surah_071_tr_v1.json",
+      "sizeBytes": 15966,
+      "sha256": "2a6322c3f99296e364cb4c842778cc873ecb5b8a20c007f4a56304e3e547478b"
+    },
+    {
+      "packId": "pack_surah_072_tr",
+      "surahId": 72,
+      "version": 1,
+      "filename": "pack_surah_072_tr_v1.json",
+      "sizeBytes": 17433,
+      "sha256": "250818c48e802c41093afe3ec04f1929e348808e91e4179f4839286e6e14ad85"
+    },
+    {
+      "packId": "pack_surah_073_tr",
+      "surahId": 73,
+      "version": 1,
+      "filename": "pack_surah_073_tr_v1.json",
+      "sizeBytes": 12387,
+      "sha256": "bf72cd6764e256c4f0c82b319080fd4b65aad2b231699045d7a59c918bb8ce73"
+    },
+    {
+      "packId": "pack_surah_074_tr",
+      "surahId": 74,
+      "version": 1,
+      "filename": "pack_surah_074_tr_v1.json",
+      "sizeBytes": 26819,
+      "sha256": "1085698fea350082eb41319cc549033e6210d47b7eb4d7d7e652e99a24c3e962"
+    },
+    {
+      "packId": "pack_surah_075_tr",
+      "surahId": 75,
+      "version": 1,
+      "filename": "pack_surah_075_tr_v1.json",
+      "sizeBytes": 18318,
+      "sha256": "ea067aaaafd98742433a50aecc28ccced0043f09fe92add93a56b91967a95ece"
+    },
+    {
+      "packId": "pack_surah_076_tr",
+      "surahId": 76,
+      "version": 1,
+      "filename": "pack_surah_076_tr_v1.json",
+      "sizeBytes": 16771,
+      "sha256": "2b9482991908f7b8cee5e3da0477b2741484ddb3b8a24bfd3fca02c7c83b9981"
+    },
+    {
+      "packId": "pack_surah_077_tr",
+      "surahId": 77,
+      "version": 1,
+      "filename": "pack_surah_077_tr_v1.json",
+      "sizeBytes": 23687,
+      "sha256": "c3a0a30ae2fcc515de6c77683c83208a5bc55b7e195e8bdb390cde2c520e7d7f"
+    },
+    {
+      "packId": "pack_surah_078_tr",
+      "surahId": 78,
+      "version": 1,
+      "filename": "pack_surah_078_tr_v1.json",
+      "sizeBytes": 18560,
+      "sha256": "57a8776b7a5df2171b24678796132db18882d1d1ee0f9ff8e7931abae020e365"
+    },
+    {
+      "packId": "pack_surah_079_tr",
+      "surahId": 79,
+      "version": 1,
+      "filename": "pack_surah_079_tr_v1.json",
+      "sizeBytes": 20210,
+      "sha256": "f245296c59fdbe149635ca9985716bcfb344698092b4233cc5a85ce73e9ce53b"
+    },
+    {
+      "packId": "pack_surah_080_tr",
+      "surahId": 80,
+      "version": 1,
+      "filename": "pack_surah_080_tr_v1.json",
+      "sizeBytes": 18635,
+      "sha256": "38e4344c9b29749582076980c5f439ab181caaea4f8e6ab60b3385c0ce7de8c7"
+    },
+    {
+      "packId": "pack_surah_081_tr",
+      "surahId": 81,
+      "version": 1,
+      "filename": "pack_surah_081_tr_v1.json",
+      "sizeBytes": 12560,
+      "sha256": "4aed0673ea627ea2f9579bb013425935dce17e82312dbcd00313a70550b4bae9"
+    },
+    {
+      "packId": "pack_surah_082_tr",
+      "surahId": 82,
+      "version": 1,
+      "filename": "pack_surah_082_tr_v1.json",
+      "sizeBytes": 8670,
+      "sha256": "67271c5366608891c88249011af5ff9cbc70366b0d26b690fa8f6f4af9558a58"
+    },
+    {
+      "packId": "pack_surah_083_tr",
+      "surahId": 83,
+      "version": 1,
+      "filename": "pack_surah_083_tr_v1.json",
+      "sizeBytes": 16957,
+      "sha256": "b42fdc35c3fe9acb05829347681d2fd26d4b365273d673d3d44984e397e240ba"
+    },
+    {
+      "packId": "pack_surah_084_tr",
+      "surahId": 84,
+      "version": 1,
+      "filename": "pack_surah_084_tr_v1.json",
+      "sizeBytes": 11741,
+      "sha256": "552accbb8cfc1a3599b339f32d6933aaaa7f272219d1801ef176fe09c09c8808"
+    },
+    {
+      "packId": "pack_surah_085_tr",
+      "surahId": 85,
+      "version": 1,
+      "filename": "pack_surah_085_tr_v1.json",
+      "sizeBytes": 11031,
+      "sha256": "b2fb6aa5a030e2888a6e4043fafdcf410ee9d857e76b1e9d26b944809b16d851"
+    },
+    {
+      "packId": "pack_surah_086_tr",
+      "surahId": 86,
+      "version": 1,
+      "filename": "pack_surah_086_tr_v1.json",
+      "sizeBytes": 7337,
+      "sha256": "2b736213810e9685ac6755a4a8cca53ef25509707a926fcb8c782dbdd4b430ff"
+    },
+    {
+      "packId": "pack_surah_087_tr",
+      "surahId": 87,
+      "version": 1,
+      "filename": "pack_surah_087_tr_v1.json",
+      "sizeBytes": 8185,
+      "sha256": "0792e4a4c8625eff9c266ebb177fdbd7d11202a7a03dcb26cec7cb40eb22cca1"
+    },
+    {
+      "packId": "pack_surah_088_tr",
+      "surahId": 88,
+      "version": 1,
+      "filename": "pack_surah_088_tr_v1.json",
+      "sizeBytes": 11361,
+      "sha256": "fdd27b44c190bebb2512d0d5867d3b687f22823ae4e040a93def26a66d530df4"
+    },
+    {
+      "packId": "pack_surah_089_tr",
+      "surahId": 89,
+      "version": 1,
+      "filename": "pack_surah_089_tr_v1.json",
+      "sizeBytes": 14211,
+      "sha256": "0c1e365a837817dfd0003bc031a349c38376eb9c8908efacebadf5741b91f0c9"
+    },
+    {
+      "packId": "pack_surah_090_tr",
+      "surahId": 90,
+      "version": 1,
+      "filename": "pack_surah_090_tr_v1.json",
+      "sizeBytes": 8988,
+      "sha256": "91f6c60b665e9400dff4c5bee8e1629e774ccf50021132a137cb44fad9d25769"
+    },
+    {
+      "packId": "pack_surah_091_tr",
+      "surahId": 91,
+      "version": 1,
+      "filename": "pack_surah_091_tr_v1.json",
+      "sizeBytes": 6613,
+      "sha256": "27c85d132b5f3293f2e34fae452407607b6b9060cf62a67f66a2c7be5065f9cc"
+    },
+    {
+      "packId": "pack_surah_092_tr",
+      "surahId": 92,
+      "version": 1,
+      "filename": "pack_surah_092_tr_v1.json",
+      "sizeBytes": 9790,
+      "sha256": "17124883d13ea3dc1a4d1c2458d8b7333b097e0c3e6f9a10cbf16700e10d7373"
+    },
+    {
+      "packId": "pack_surah_093_tr",
+      "surahId": 93,
+      "version": 1,
+      "filename": "pack_surah_093_tr_v1.json",
+      "sizeBytes": 4683,
+      "sha256": "cf317462d83efa07935cc55e99c06114beb193a12d42b032fcae6694a1f74cae"
+    },
+    {
+      "packId": "pack_surah_094_tr",
+      "surahId": 94,
+      "version": 1,
+      "filename": "pack_surah_094_tr_v1.json",
+      "sizeBytes": 3369,
+      "sha256": "2c4f21308252a0c5f244a1fa73c345a5a7babcf5d8f57733a2400c34b7835ed3"
+    },
+    {
+      "packId": "pack_surah_095_tr",
+      "surahId": 95,
+      "version": 1,
+      "filename": "pack_surah_095_tr_v1.json",
+      "sizeBytes": 3601,
+      "sha256": "5fbc5f7aca9d84b4d87184da1de23c694d602142cd64a30d5ec3dad2c65bf796"
+    },
+    {
+      "packId": "pack_surah_096_tr",
+      "surahId": 96,
+      "version": 1,
+      "filename": "pack_surah_096_tr_v1.json",
+      "sizeBytes": 8535,
+      "sha256": "d2804eda2d7d62bc90b0aa0bc00c0949fe9bb6247a8760d391760caa9c515299"
+    },
+    {
+      "packId": "pack_surah_097_tr",
+      "surahId": 97,
+      "version": 1,
+      "filename": "pack_surah_097_tr_v1.json",
+      "sizeBytes": 2418,
+      "sha256": "007f1379626d0f6611e816c7627a4652da38ec638276dc10b266a6af649e0e66"
+    },
+    {
+      "packId": "pack_surah_098_tr",
+      "surahId": 98,
+      "version": 1,
+      "filename": "pack_surah_098_tr_v1.json",
+      "sizeBytes": 5723,
+      "sha256": "7a68a4d37c71597e2f8266265cddfc783dfcee2dd1e9394e1fb873f1629a49bd"
+    },
+    {
+      "packId": "pack_surah_099_tr",
+      "surahId": 99,
+      "version": 1,
+      "filename": "pack_surah_099_tr_v1.json",
+      "sizeBytes": 4026,
+      "sha256": "82e5a77594ab5d82748c04c6dbfdef2250203e51e573a3add0116f6b606e6b43"
+    },
+    {
+      "packId": "pack_surah_100_tr",
+      "surahId": 100,
+      "version": 1,
+      "filename": "pack_surah_100_tr_v1.json",
+      "sizeBytes": 4842,
+      "sha256": "68240ea27d4ef9de92b7a7f250dac9197b029d8cd628b205ebae5878fca0ca84"
+    },
+    {
+      "packId": "pack_surah_101_tr",
+      "surahId": 101,
+      "version": 1,
+      "filename": "pack_surah_101_tr_v1.json",
+      "sizeBytes": 4642,
+      "sha256": "055b148cccfd71c8bf6b2203b29fbaf4c0a3c9231712e0c426a0f5f5dc3f139c"
+    },
+    {
+      "packId": "pack_surah_102_tr",
+      "surahId": 102,
+      "version": 1,
+      "filename": "pack_surah_102_tr_v1.json",
+      "sizeBytes": 3662,
+      "sha256": "3879cb2e3690e02558b944ba946f919d73e3724de40f64aab940d3f2c1cf7ba7"
+    },
+    {
+      "packId": "pack_surah_103_tr",
+      "surahId": 103,
+      "version": 1,
+      "filename": "pack_surah_103_tr_v1.json",
+      "sizeBytes": 1572,
+      "sha256": "e71d25956a33ef4a54326800b0833cda46829650f20e7da660335a16ef124f28"
+    },
+    {
+      "packId": "pack_surah_104_tr",
+      "surahId": 104,
+      "version": 1,
+      "filename": "pack_surah_104_tr_v1.json",
+      "sizeBytes": 4075,
+      "sha256": "d6725597cd98e056f9b5dd376626dce5580523817e43481c99ed0988b50634ea"
+    },
+    {
+      "packId": "pack_surah_105_tr",
+      "surahId": 105,
+      "version": 1,
+      "filename": "pack_surah_105_tr_v1.json",
+      "sizeBytes": 2342,
+      "sha256": "d41d149c14a8ed3054d3d89bbf3881981698a9c22489360579ba236f35201b1d"
+    },
+    {
+      "packId": "pack_surah_106_tr",
+      "surahId": 106,
+      "version": 1,
+      "filename": "pack_surah_106_tr_v1.json",
+      "sizeBytes": 2100,
+      "sha256": "cee23293ad0180a6f38b805643e36992784d12c0744034b1397411ad9025ae40"
+    },
+    {
+      "packId": "pack_surah_107_tr",
+      "surahId": 107,
+      "version": 1,
+      "filename": "pack_surah_107_tr_v1.json",
+      "sizeBytes": 3048,
+      "sha256": "32fe300a922425faa3a88fda833f08137abcf99070475232b25726fad6084d5c"
+    },
+    {
+      "packId": "pack_surah_108_tr",
+      "surahId": 108,
+      "version": 1,
+      "filename": "pack_surah_108_tr_v1.json",
+      "sizeBytes": 1397,
+      "sha256": "f80f6462682e36b375edc96c2f171703aa166b0bf71bdce97641930063cb3420"
+    },
+    {
+      "packId": "pack_surah_109_tr",
+      "surahId": 109,
+      "version": 1,
+      "filename": "pack_surah_109_tr_v1.json",
+      "sizeBytes": 2684,
+      "sha256": "75bec7ad38a0e5dc647f50d6d9bbc6ad5ab059cecc975c701848fb7f80eb80e5"
+    },
+    {
+      "packId": "pack_surah_110_tr",
+      "surahId": 110,
+      "version": 1,
+      "filename": "pack_surah_110_tr_v1.json",
+      "sizeBytes": 1994,
+      "sha256": "f836af7e802a588995b4459716487ce5d21dd1ce18ce9eba4d89189279a6a651"
+    },
+    {
+      "packId": "pack_surah_111_tr",
+      "surahId": 111,
+      "version": 1,
+      "filename": "pack_surah_111_tr_v1.json",
+      "sizeBytes": 2260,
+      "sha256": "7a189c87c51417edd3860f9a2aedcffd7349f21246ff8353a4f1e09d723ba650"
+    },
+    {
+      "packId": "pack_surah_112_tr",
+      "surahId": 112,
+      "version": 1,
+      "filename": "pack_surah_112_tr_v1.json",
+      "sizeBytes": 1716,
+      "sha256": "f2893e9284c8c321a8b161c57a3292493177012feed819b9af3c202534b98caf"
+    },
+    {
+      "packId": "pack_surah_113_tr",
+      "surahId": 113,
+      "version": 1,
+      "filename": "pack_surah_113_tr_v1.json",
+      "sizeBytes": 3122,
+      "sha256": "3118e3af4fde4fb4e4c9c3fa66aedaf78a33eae08ff6bc4a616f6248241067d5"
+    },
+    {
+      "packId": "pack_surah_114_tr",
+      "surahId": 114,
+      "version": 1,
+      "filename": "pack_surah_114_tr_v1.json",
+      "sizeBytes": 3599,
+      "sha256": "42445edbdd6110786b0d6a14fb38868c02db1a045066e9c0c1e4970683da5365"
+    }
+  ]
+}

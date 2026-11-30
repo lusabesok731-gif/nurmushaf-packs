@@ -1,0 +1,431 @@
+{
+  "packId": "pack_surah_089_tr",
+  "version": 1,
+  "surahId": 89,
+  "ayahs": [
+    {
+      "ayahNumber": 1,
+      "textUthmani": " وَٱلْفَجْرِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "textUthmani": "وَلَيَالٍ عَشْرٍ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "textUthmani": "وَٱلشَّفْعِ وَٱلْوَتْرِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "textUthmani": "وَٱلَّيْلِ إِذَا يَسْرِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "textUthmani": "هَلْ فِى ذَٰلِكَ قَسَمٌ لِّذِى حِجْرٍ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "textUthmani": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "textUthmani": "إِرَمَ ذَاتِ ٱلْعِمَادِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "textUthmani": "ٱلَّتِى لَمْ يُخْلَقْ مِثْلُهَا فِى ٱلْبِلَـٰدِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 9,
+      "textUthmani": "وَثَمُودَ ٱلَّذِينَ جَابُوا۟ ٱلصَّخْرَ بِٱلْوَادِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 10,
+      "textUthmani": "وَفِرْعَوْنَ ذِى ٱلْأَوْتَادِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 11,
+      "textUthmani": "ٱلَّذِينَ طَغَوْا۟ فِى ٱلْبِلَـٰدِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 12,
+      "textUthmani": "فَأَكْثَرُوا۟ فِيهَا ٱلْفَسَادَ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 13,
+      "textUthmani": "فَصَبَّ عَلَيْهِمْ رَبُّكَ سَوْطَ عَذَابٍ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 14,
+      "textUthmani": "إِنَّ رَبَّكَ لَبِٱلْمِرْصَادِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 15,
+      "textUthmani": "فَأَمَّا ٱلْإِنسَـٰنُ إِذَا مَا ٱبْتَلَىٰهُ رَبُّهُۥ فَأَكْرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ رَبِّىٓ أَكْرَمَنِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 16,
+      "textUthmani": "وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ رَبِّىٓ أَهَـٰنَنِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 17,
+      "textUthmani": "كَلَّا ۖ بَل لَّا تُكْرِمُونَ ٱلْيَتِيمَ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 18,
+      "textUthmani": "وَلَا تَحَـٰٓضُّونَ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 19,
+      "textUthmani": "وَتَأْكُلُونَ ٱلتُّرَاثَ أَكْلًا لَّمًّا",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 20,
+      "textUthmani": "وَتُحِبُّونَ ٱلْمَالَ حُبًّا جَمًّا",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 21,
+      "textUthmani": "كَلَّآ إِذَا دُكَّتِ ٱلْأَرْضُ دَكًّا دَكًّا",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 22,
+      "textUthmani": "وَجَآءَ رَبُّكَ وَٱلْمَلَكُ صَفًّا صَفًّا",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 23,
+      "textUthmani": "وَجِا۟ىٓءَ يَوْمَئِذٍۭ بِجَهَنَّمَ ۚ يَوْمَئِذٍ يَتَذَكَّرُ ٱلْإِنسَـٰنُ وَأَنَّىٰ لَهُ ٱلذِّكْرَىٰ",
+      "pageNumber": 593,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 24,
+      "textUthmani": "يَقُولُ يَـٰلَيْتَنِى قَدَّمْتُ لِحَيَاتِى",
+      "pageNumber": 594,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 25,
+      "textUthmani": "فَيَوْمَئِذٍ لَّا يُعَذِّبُ عَذَابَهُۥٓ أَحَدٌ",
+      "pageNumber": 594,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 26,
+      "textUthmani": "وَلَا يُوثِقُ وَثَاقَهُۥٓ أَحَدٌ",
+      "pageNumber": 594,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 27,
+      "textUthmani": "يَـٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ",
+      "pageNumber": 594,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 28,
+      "textUthmani": "ٱرْجِعِىٓ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً",
+      "pageNumber": 594,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 29,
+      "textUthmani": "فَٱدْخُلِى فِى عِبَـٰدِى",
+      "pageNumber": 594,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 30,
+      "textUthmani": "وَٱدْخُلِى جَنَّتِى",
+      "pageNumber": 594,
+      "juzNumber": 30,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "translations": [
+    {
+      "ayahNumber": 1,
+      "sourceId": "tr_diyanet",
+      "text": "Tanyerinin ağarmasına and olsun;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "sourceId": "tr_diyanet",
+      "text": "Zilhicce ayının ilk on gecesine and olsun;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "sourceId": "tr_diyanet",
+      "text": "Herşeyin çiftine de, tekine de and olsun;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "sourceId": "tr_diyanet",
+      "text": "Gelip geçen geceye and olsun ki, bunların her biri akıl sahibi için birer yemine değmez mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "sourceId": "tr_diyanet",
+      "text": "Gelip geçen geceye and olsun ki, bunların her biri akıl sahibi için birer yemine değmez mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "sourceId": "tr_diyanet",
+      "text": "Rabbinin, hiçbir memlekette benzeri ortaya konmayan sütunlara sahip İrem şehrinde oturan Ad milletine ne ettiğini görmedin mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "sourceId": "tr_diyanet",
+      "text": "Rabbinin, hiçbir memlekette benzeri ortaya konmayan sütunlara sahip İrem şehrinde oturan Ad milletine ne ettiğini görmedin mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "sourceId": "tr_diyanet",
+      "text": "Rabbinin, hiçbir memlekette benzeri ortaya konmayan sütunlara sahip İrem şehrinde oturan Ad milletine ne ettiğini görmedin mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 9,
+      "sourceId": "tr_diyanet",
+      "text": "Vadide kayaları kesip yontan Semud milletine, memleketlerde aşırı giden, oralarda bozgunculuğu artıran, sarsılmaz bir saltanat sahibi Firavun'a Rabbinin ne ettiğini görmedin mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 10,
+      "sourceId": "tr_diyanet",
+      "text": "Vadide kayaları kesip yontan Semud milletine, memleketlerde aşırı giden, oralarda bozgunculuğu artıran, sarsılmaz bir saltanat sahibi Firavun'a Rabbinin ne ettiğini görmedin mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 11,
+      "sourceId": "tr_diyanet",
+      "text": "Vadide kayaları kesip yontan Semud milletine, memleketlerde aşırı giden, oralarda bozgunculuğu artıran, sarsılmaz bir saltanat sahibi Firavun'a Rabbinin ne ettiğini görmedin mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 12,
+      "sourceId": "tr_diyanet",
+      "text": "Vadide kayaları kesip yontan Semud milletine, memleketlerde aşırı giden, oralarda bozgunculuğu artıran, sarsılmaz bir saltanat sahibi Firavun'a Rabbinin ne ettiğini görmedin mi?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 13,
+      "sourceId": "tr_diyanet",
+      "text": "Rabbin onları azap kırbacından geçirmiştir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 14,
+      "sourceId": "tr_diyanet",
+      "text": "Doğrusu Rabbin hep gözetlemektedir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 15,
+      "sourceId": "tr_diyanet",
+      "text": "Rabbin denemek için bir insana iyilik edip, nimet verdiği zaman, o: &quot;Rabbim beni şerefli kıldı&quot; der.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 16,
+      "sourceId": "tr_diyanet",
+      "text": "Ama onu sınamak için rızkını daraltıp bir ölçüye göre verdiği zaman: &quot;Rabbim bana hor baktı&quot; der.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 17,
+      "sourceId": "tr_diyanet",
+      "text": "Hayır; yetime karşı cömert davranmıyorsunuz.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 18,
+      "sourceId": "tr_diyanet",
+      "text": "Yoksulu yedirmek konusunda birbirinize özenmiyorsunuz.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 19,
+      "sourceId": "tr_diyanet",
+      "text": "Size kalan mirası hak gözetmeden yiyorsunuz.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 20,
+      "sourceId": "tr_diyanet",
+      "text": "Malı pek çok seviyorsunuz.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 21,
+      "sourceId": "tr_diyanet",
+      "text": "Ama yer, çarpılıp paralandığı zaman;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 22,
+      "sourceId": "tr_diyanet",
+      "text": "Melekler sıra sıra dizilip, Rabbinin buyruğu gelince,",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 23,
+      "sourceId": "tr_diyanet",
+      "text": "O gün, cehennem ortaya konur. O gün insan öğüt almaya çalışır ama artık öğütten ona ne?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 24,
+      "sourceId": "tr_diyanet",
+      "text": "&quot;Keşke bu hayatım için önceden bir şey yapsaymışım&quot; der.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 25,
+      "sourceId": "tr_diyanet",
+      "text": "O gün, hiç kimse, Allah'ın azabettiği gibi azabedemez.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 26,
+      "sourceId": "tr_diyanet",
+      "text": "Hiç kimse O'nun vurduğu bağ gibisini bağlayamaz.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 27,
+      "sourceId": "tr_diyanet",
+      "text": "Ey huzur içinde olan can!",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 28,
+      "sourceId": "tr_diyanet",
+      "text": "O, senden, sen de O'ndan hoşnut olarak Rabbine dön!",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 29,
+      "sourceId": "tr_diyanet",
+      "text": "Ey can! İyi kullarımın arasına gir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 30,
+      "sourceId": "tr_diyanet",
+      "text": "Cennetime gir.",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "words": [],
+  "tafsirs": []
+}

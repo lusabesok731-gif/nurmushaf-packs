@@ -1,0 +1,1103 @@
+{
+  "packId": "pack_surah_055_tr",
+  "version": 1,
+  "surahId": 55,
+  "ayahs": [
+    {
+      "ayahNumber": 1,
+      "textUthmani": " ٱلرَّحْمَـٰنُ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "textUthmani": "عَلَّمَ ٱلْقُرْءَانَ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "textUthmani": "خَلَقَ ٱلْإِنسَـٰنَ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "textUthmani": "عَلَّمَهُ ٱلْبَيَانَ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "textUthmani": "ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "textUthmani": "وَٱلنَّجْمُ وَٱلشَّجَرُ يَسْجُدَانِ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "textUthmani": "وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ ٱلْمِيزَانَ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "textUthmani": "أَلَّا تَطْغَوْا۟ فِى ٱلْمِيزَانِ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 9,
+      "textUthmani": "وَأَقِيمُوا۟ ٱلْوَزْنَ بِٱلْقِسْطِ وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 10,
+      "textUthmani": "وَٱلْأَرْضَ وَضَعَهَا لِلْأَنَامِ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 11,
+      "textUthmani": "فِيهَا فَـٰكِهَةٌ وَٱلنَّخْلُ ذَاتُ ٱلْأَكْمَامِ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 12,
+      "textUthmani": "وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَٱلرَّيْحَانُ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 13,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 14,
+      "textUthmani": "خَلَقَ ٱلْإِنسَـٰنَ مِن صَلْصَـٰلٍ كَٱلْفَخَّارِ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 15,
+      "textUthmani": "وَخَلَقَ ٱلْجَآنَّ مِن مَّارِجٍ مِّن نَّارٍ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 16,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 531,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 17,
+      "textUthmani": "رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 18,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 19,
+      "textUthmani": "مَرَجَ ٱلْبَحْرَيْنِ يَلْتَقِيَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 20,
+      "textUthmani": "بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 21,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 22,
+      "textUthmani": "يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 23,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 24,
+      "textUthmani": "وَلَهُ ٱلْجَوَارِ ٱلْمُنشَـَٔاتُ فِى ٱلْبَحْرِ كَٱلْأَعْلَـٰمِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 25,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 26,
+      "textUthmani": "كُلُّ مَنْ عَلَيْهَا فَانٍ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 27,
+      "textUthmani": "وَيَبْقَىٰ وَجْهُ رَبِّكَ ذُو ٱلْجَلَـٰلِ وَٱلْإِكْرَامِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 28,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 29,
+      "textUthmani": "يَسْـَٔلُهُۥ مَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ كُلَّ يَوْمٍ هُوَ فِى شَأْنٍ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 30,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 31,
+      "textUthmani": "سَنَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 32,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 33,
+      "textUthmani": "يَـٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ إِنِ ٱسْتَطَعْتُمْ أَن تَنفُذُوا۟ مِنْ أَقْطَارِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ فَٱنفُذُوا۟ ۚ لَا تَنفُذُونَ إِلَّا بِسُلْطَـٰنٍ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 34,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 35,
+      "textUthmani": "يُرْسَلُ عَلَيْكُمَا شُوَاظٌ مِّن نَّارٍ وَنُحَاسٌ فَلَا تَنتَصِرَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 36,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 37,
+      "textUthmani": "فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتْ وَرْدَةً كَٱلدِّهَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 38,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 39,
+      "textUthmani": "فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌ وَلَا جَآنٌّ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 40,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 532,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 41,
+      "textUthmani": "يُعْرَفُ ٱلْمُجْرِمُونَ بِسِيمَـٰهُمْ فَيُؤْخَذُ بِٱلنَّوَٰصِى وَٱلْأَقْدَامِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 42,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 43,
+      "textUthmani": "هَـٰذِهِۦ جَهَنَّمُ ٱلَّتِى يُكَذِّبُ بِهَا ٱلْمُجْرِمُونَ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 44,
+      "textUthmani": "يَطُوفُونَ بَيْنَهَا وَبَيْنَ حَمِيمٍ ءَانٍ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 45,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 46,
+      "textUthmani": "وَلِمَنْ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 47,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 48,
+      "textUthmani": "ذَوَاتَآ أَفْنَانٍ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 49,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 50,
+      "textUthmani": "فِيهِمَا عَيْنَانِ تَجْرِيَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 51,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 52,
+      "textUthmani": "فِيهِمَا مِن كُلِّ فَـٰكِهَةٍ زَوْجَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 53,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 54,
+      "textUthmani": "مُتَّكِـِٔينَ عَلَىٰ فُرُشٍۭ بَطَآئِنُهَا مِنْ إِسْتَبْرَقٍ ۚ وَجَنَى ٱلْجَنَّتَيْنِ دَانٍ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 55,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 56,
+      "textUthmani": "فِيهِنَّ قَـٰصِرَٰتُ ٱلطَّرْفِ لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 57,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 58,
+      "textUthmani": "كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 59,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 60,
+      "textUthmani": "هَلْ جَزَآءُ ٱلْإِحْسَـٰنِ إِلَّا ٱلْإِحْسَـٰنُ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 61,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 62,
+      "textUthmani": "وَمِن دُونِهِمَا جَنَّتَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 63,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 64,
+      "textUthmani": "مُدْهَآمَّتَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 65,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 66,
+      "textUthmani": "فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 67,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 533,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 68,
+      "textUthmani": "فِيهِمَا فَـٰكِهَةٌ وَنَخْلٌ وَرُمَّانٌ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 69,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 70,
+      "textUthmani": "فِيهِنَّ خَيْرَٰتٌ حِسَانٌ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 71,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 72,
+      "textUthmani": "حُورٌ مَّقْصُورَٰتٌ فِى ٱلْخِيَامِ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 73,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 74,
+      "textUthmani": "لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 75,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 76,
+      "textUthmani": "مُتَّكِـِٔينَ عَلَىٰ رَفْرَفٍ خُضْرٍ وَعَبْقَرِىٍّ حِسَانٍ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 77,
+      "textUthmani": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 78,
+      "textUthmani": "تَبَـٰرَكَ ٱسْمُ رَبِّكَ ذِى ٱلْجَلَـٰلِ وَٱلْإِكْرَامِ",
+      "pageNumber": 534,
+      "juzNumber": 27,
+      "sourceName": "Quran.com / Tanzil Uthmani",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "translations": [
+    {
+      "ayahNumber": 1,
+      "sourceId": "tr_diyanet",
+      "text": "Rahman olan Allah Kuran'ı öğretti;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 2,
+      "sourceId": "tr_diyanet",
+      "text": "Rahman olan Allah Kuran'ı öğretti;",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 3,
+      "sourceId": "tr_diyanet",
+      "text": "İnsanı yarattı, ona konuşmayı öğretti.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 4,
+      "sourceId": "tr_diyanet",
+      "text": "İnsanı yarattı, ona konuşmayı öğretti.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 5,
+      "sourceId": "tr_diyanet",
+      "text": "Güneş ve ayın hareketleri bir hesaba göredir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 6,
+      "sourceId": "tr_diyanet",
+      "text": "Bitkiler ve ağaçlar O'nun buyruğuna boyun eğerler.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 7,
+      "sourceId": "tr_diyanet",
+      "text": "O, göğü yükseltmiştir; tartıyı koymuştur.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 8,
+      "sourceId": "tr_diyanet",
+      "text": "Artık tartıda tecavüz etmeyin.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 9,
+      "sourceId": "tr_diyanet",
+      "text": "Tartmayı doğru yapın, tartıyı eksik tutmayın.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 10,
+      "sourceId": "tr_diyanet",
+      "text": "Allah, yeri yaratıkları için meydana getirmiştir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 11,
+      "sourceId": "tr_diyanet",
+      "text": "Orada meyveler, salkımlı hurma ağaçları, kabuklu taneler, güzel kokulu otlar vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 12,
+      "sourceId": "tr_diyanet",
+      "text": "Orada meyveler, salkımlı hurma ağaçları, kabuklu taneler, güzel kokulu otlar vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 13,
+      "sourceId": "tr_diyanet",
+      "text": "Ey insanlar ve cinler! Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 14,
+      "sourceId": "tr_diyanet",
+      "text": "O, insanı pişmiş çamur gibi kuru balçıktan yaratmıştır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 15,
+      "sourceId": "tr_diyanet",
+      "text": "Cinleri de yalın bir alevden yaratmıştır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 16,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken; Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 17,
+      "sourceId": "tr_diyanet",
+      "text": "O, iki doğunun Rabbidir, iki batının Rabbidir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 18,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 19,
+      "sourceId": "tr_diyanet",
+      "text": "Acı ve tatlı sulu iki denizi birbirine kavuşmamak üzere salıvermiştir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 20,
+      "sourceId": "tr_diyanet",
+      "text": "Aralarında bir engel vardır; birbirinin sınırını aşamazlar.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 21,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 22,
+      "sourceId": "tr_diyanet",
+      "text": "Bu iki denizden de inci ve mercan çıkar.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 23,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 24,
+      "sourceId": "tr_diyanet",
+      "text": "Denizde yürüyen dağlar gibi gemiler O'nundur.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 25,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 26,
+      "sourceId": "tr_diyanet",
+      "text": "Yeryüzünde bulunan her şey fanidir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 27,
+      "sourceId": "tr_diyanet",
+      "text": "Ancak, yüce ve cömert olan Rabbinin varlığı bakidir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 28,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 29,
+      "sourceId": "tr_diyanet",
+      "text": "Göklerde ve yerde olan kimseler her şeyi O'ndan isterler; O her an kainata tasarruf etmektedir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 30,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 31,
+      "sourceId": "tr_diyanet",
+      "text": "Ey insan ve cin toplulukları! Sizin de hesabınızı ele alacağız.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 32,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 33,
+      "sourceId": "tr_diyanet",
+      "text": "Ey cin ve insan toplulukları! Göklerin ve yerin çevresini aşıp geçmeye gücünüz yetiyorsa geçin! Ama Allah'ın verdiği bir güç olmaksızın geçemezsiniz ki!",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 34,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 35,
+      "sourceId": "tr_diyanet",
+      "text": "Ey insanlar ve cinler! Üzerinize dumansız bir alev ve ateşsiz bir duman gönderilir de kurtulamazsınız.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 36,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 37,
+      "sourceId": "tr_diyanet",
+      "text": "Gök yarılıp da, gül gibi kızardığı, yağ gibi eridiği zaman haliniz nice olur?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 38,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 39,
+      "sourceId": "tr_diyanet",
+      "text": "O gün ne insana ve ne cine suçu sorulur.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 40,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 41,
+      "sourceId": "tr_diyanet",
+      "text": "Suçlular simalarından tanınırlar da, alın saçlarından ve ayaklarından yakalanırlar.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 42,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 43,
+      "sourceId": "tr_diyanet",
+      "text": "İşte suçluların yalanladıkları cehennem budur.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 44,
+      "sourceId": "tr_diyanet",
+      "text": "Onlar, cehennem ateşiyle kaynar su arasında dolaşır dururlar.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 45,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 46,
+      "sourceId": "tr_diyanet",
+      "text": "Rabbine karşı durmaktan korkan kimseye iki cennet vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 47,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 48,
+      "sourceId": "tr_diyanet",
+      "text": "Bu iki cennet türlü ağaçlarla doludur.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 49,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 50,
+      "sourceId": "tr_diyanet",
+      "text": "Bu cennetlerden akan iki kaynak vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 51,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 52,
+      "sourceId": "tr_diyanet",
+      "text": "Bu cennetlerde türlü meyveden çift çift vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 53,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 54,
+      "sourceId": "tr_diyanet",
+      "text": "Orada, örtüleri parlak atlastan yataklara yaslanırlar; iki cennetin meyvelerini de kolayca toplarlar.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 55,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 56,
+      "sourceId": "tr_diyanet",
+      "text": "Orada, bakışlarını yalnız eşlerine çevirmiş, daha önce ne insan ve ne de cinlerin dokunmuş olduğu eşler vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 57,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 58,
+      "sourceId": "tr_diyanet",
+      "text": "Onlar yakut ve mercan gibidirler.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 59,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 60,
+      "sourceId": "tr_diyanet",
+      "text": "İyiliğin karşılığı ancak iyilik değil midir?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 61,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 62,
+      "sourceId": "tr_diyanet",
+      "text": "Bu iki cennetten başka iki cennet daha vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 63,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 64,
+      "sourceId": "tr_diyanet",
+      "text": "Renkleri koyu yeşildir.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 65,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 66,
+      "sourceId": "tr_diyanet",
+      "text": "İkisinde de durmadan fışkıran iki kaynak vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 67,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 68,
+      "sourceId": "tr_diyanet",
+      "text": "İkisinde de türlü türlü meyveler, hurmalıklar ve nar ağaçları vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 69,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 70,
+      "sourceId": "tr_diyanet",
+      "text": "Oralarda iyi huylu güzel kadınlar vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 71,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 72,
+      "sourceId": "tr_diyanet",
+      "text": "Çadırlar içinde ceylan gözlüler vardır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 73,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 74,
+      "sourceId": "tr_diyanet",
+      "text": "Onlara daha önce insan da, cin de dokunmamıştır.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 75,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 76,
+      "sourceId": "tr_diyanet",
+      "text": "Cennetlikler orada yeşil yastıklara ve harikulade işlemeli döşeklere yaslanırlar.",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 77,
+      "sourceId": "tr_diyanet",
+      "text": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız?",
+      "licenseStatus": "TEMIZ"
+    },
+    {
+      "ayahNumber": 78,
+      "sourceId": "tr_diyanet",
+      "text": "Büyük ve pek cömert olan Rabbinin adı ne yücedir!",
+      "licenseStatus": "TEMIZ"
+    }
+  ],
+  "words": [],
+  "tafsirs": []
+}
